@@ -2,985 +2,409 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bahgat Ayman | Portfolio</title>
-  <meta name="description" content="Bahgat Ayman — Product Manager, front-end developer and founder of LinkSpace, based in Cairo, Egypt.">
-  <meta name="theme-color" content="#000000">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bahgat Ayman — Founder &amp; Product Builder</title>
+  <meta name="description" content="Bahgat Ayman is the founder of Link Space, a booking platform and management system for coworking spaces in Cairo, and a Product Manager at MindShift MENA.">
+  <link rel="canonical" href="https://bahgatayma.me/">
+  <meta name="theme-color" content="#08090a">
+
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bahgat Ayman | Portfolio">
-  <meta property="og:description" content="Product Manager, front-end developer and founder of LinkSpace, based in Cairo, Egypt.">
-  <meta property="og:image" content="profile.jpg">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='900' font-size='20' text-anchor='middle' fill='%23c7ff30'%3EB%3C/text%3E%3C/svg%3E">
+  <meta property="og:site_name" content="Bahgat Ayman">
+  <meta property="og:title" content="Bahgat Ayman — Founder &amp; Product Builder">
+  <meta property="og:description" content="Founder of Link Space. Product Manager at MindShift MENA. I build businesses and the products that run them.">
+  <meta property="og:url" content="https://bahgatayma.me/">
+  <meta property="og:image" content="https://bahgatayma.me/profile.jpg">
+  <meta property="og:image:alt" content="Portrait of Bahgat Ayman">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
   <script>document.documentElement.classList.add('js');</script>
 
-  <style>
-    :root {
-      --lime: #c7ff30;
-      --bg: #000000;
-      --surface: #0f0f0f;
-      --surface2: #181818;
-      --border: #242424;
-      --text: #ebebeb;
-      --text-2: #a8a8a8;
-      --muted: #949494;
-      --nav-h: 62px;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); }
-
-    :focus-visible {
-      outline: 2px solid var(--lime);
-      outline-offset: 3px;
-      border-radius: 6px;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'Cairo', sans-serif;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    ::-webkit-scrollbar { width: 4px; }
-    ::-webkit-scrollbar-track { background: var(--bg); }
-    ::-webkit-scrollbar-thumb { background: var(--lime); border-radius: 2px; }
-
-    /* ===== NAVBAR ===== */
-    .navbar {
-      position: fixed;
-      width: 100%;
-      top: 0;
-      background: rgba(0,0,0,0.92);
-      backdrop-filter: blur(14px);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 16px 50px;
-      z-index: 1000;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .logo { color: var(--lime); font-size: 1.3rem; font-weight: 900; text-decoration: none; }
-
-    .nav-links { display: flex; list-style: none; gap: 32px; }
-
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 600;
-      transition: color 0.2s;
-      position: relative;
-    }
-
-    .nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: -3px; left: 0;
-      width: 0; height: 2px;
-      background: var(--lime);
-      border-radius: 2px;
-      transition: width 0.3s;
-    }
-
-    .nav-links a:hover,
-    .nav-links a[aria-current="true"] { color: var(--lime); }
-    .nav-links a:hover::after,
-    .nav-links a[aria-current="true"]::after { width: 100%; }
-
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      background: none;
-      border: none;
-      padding: 4px;
-    }
-
-    .hamburger span {
-      display: block;
-      width: 24px; height: 2px;
-      background: var(--text);
-      border-radius: 2px;
-      transition: transform 0.3s, opacity 0.3s;
-    }
-
-    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .hamburger.open span:nth-child(2) { opacity: 0; }
-    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-    .mobile-menu {
-      display: none;
-      position: fixed;
-      top: var(--nav-h); left: 0;
-      width: 100%;
-      background: rgba(0,0,0,0.97);
-      backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--border);
-      z-index: 999;
-      padding: 16px 0;
-    }
-
-    .mobile-menu.open { display: block; }
-    .mobile-menu ul { list-style: none; }
-
-    .mobile-menu a {
-      display: block;
-      padding: 13px 28px;
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 1rem;
-      font-weight: 600;
-      transition: color 0.2s, background-color 0.2s, border-color 0.2s;
-      border-left: 3px solid transparent;
-    }
-
-    .mobile-menu a:hover,
-    .mobile-menu a[aria-current="true"] {
-      color: var(--lime);
-      border-left-color: var(--lime);
-      background: rgba(199,255,48,0.04);
-    }
-
-    /* ===== HERO ===== */
-    .hero {
-      min-height: 100vh;
-      min-height: 100svh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 110px 40px 80px;
-    }
-
-    .hero-inner {
-      max-width: 960px;
-      width: 100%;
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 60px;
-      align-items: center;
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 6px 16px;
-      border-radius: 100px;
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-bottom: 22px;
-      font-weight: 600;
-      animation: fadeUp 0.7s ease both;
-    }
-
-    .hero-badge .dot {
-      width: 7px; height: 7px;
-      border-radius: 50%;
-      background: var(--lime);
-      animation: blink 2s infinite;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.4rem, 5vw, 4rem);
-      font-weight: 900;
-      line-height: 1.1;
-      margin-bottom: 12px;
-      animation: fadeUp 0.7s ease 0.1s both;
-    }
-
-    .hero h1 .accent { color: var(--lime); }
-
-    .hero .hero-role {
-      font-size: 1.05rem;
-      color: var(--text);
-      font-weight: 600;
-      margin-bottom: 18px;
-      animation: fadeUp 0.7s ease 0.2s both;
-    }
-
-    .hero .hero-summary {
-      max-width: 500px;
-      color: var(--text-2);
-      font-size: 0.97rem;
-      font-weight: 400;
-      margin-bottom: 30px;
-      animation: fadeUp 0.7s ease 0.3s both;
-    }
-
-    .hero-btns {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      animation: fadeUp 0.7s ease 0.4s both;
-    }
-
-    .hero-photo { animation: fadeUp 0.7s ease 0.2s both; }
-
-    .photo-frame {
-      width: 350px; height: 350px;
-      border-radius: 50%;
-      border: 2px solid var(--border);
-      overflow: hidden;
-      background: var(--surface);
-      transition: border-color 0.3s;
-    }
-
-    .photo-frame img {
-      width: 100%; height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    /* ===== BUTTONS ===== */
-    .btn {
-      padding: 12px 26px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.9rem;
-      font-family: 'Cairo', sans-serif;
-      transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s, box-shadow 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      border: none;
-      cursor: pointer;
-    }
-
-    .primary { background: var(--lime); color: #000; }
-    .primary:hover {
-      background: #d5ff4a;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 28px rgba(199,255,48,0.22);
-    }
-
-    .secondary {
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: var(--surface);
-    }
-
-    .secondary:hover {
-      border-color: var(--lime);
-      color: var(--lime);
-      transform: translateY(-2px);
-    }
-
-    /* ===== SECTIONS ===== */
-    section {
-      padding: 90px 40px;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    .section-label {
-      font-size: 0.75rem;
-      color: var(--lime);
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-      font-weight: 700;
-    }
-
-    .section-title {
-      font-size: clamp(1.7rem, 4vw, 2.4rem);
-      font-weight: 900;
-      margin-bottom: 46px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .title-bar {
-      width: 36px; height: 3px;
-      background: var(--lime);
-      border-radius: 2px;
-      flex-shrink: 0;
-    }
-
-    /* ===== ABOUT ===== */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
-      align-items: start;
-    }
-
-    .about-text p {
-      color: var(--text-2);
-      font-size: 0.97rem;
-      line-height: 1.9;
-      font-weight: 400;
-      margin-bottom: 14px;
-    }
-
-    .about-info {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-top: 6px;
-    }
-
-    .about-info-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.9rem;
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    .about-info-item svg { flex-shrink: 0; color: var(--lime); }
-    .about-text strong { color: var(--lime); font-weight: 700; }
-    .about-info-item a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
-    .about-info-item a:hover { color: var(--lime); }
-
-    .stat-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px 20px;
-    }
-
-    .stat-card .num {
-      font-size: 1.9rem;
-      font-weight: 900;
-      color: var(--lime);
-      line-height: 1;
-      margin-bottom: 4px;
-    }
-
-    .stat-card .lbl {
-      font-size: 0.78rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    /* ===== CARDS ===== */
-    .card-box {
-      background: var(--surface);
-      padding: 26px 30px;
-      margin-bottom: 14px;
-      border-radius: 16px;
-      border: 1px solid var(--border);
-    }
-
-    .card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      margin-bottom: 8px;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .card-header-left { display: flex; flex-direction: column; gap: 4px; }
-    .card-box h3 { font-size: 1.05rem; font-weight: 800; }
-
-    .card-date {
-      font-size: 0.75rem;
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    .card-tag {
-      font-size: 0.75rem;
-      color: var(--lime);
-      background: rgba(199,255,48,0.08);
-      border: 1px solid rgba(199,255,48,0.18);
-      padding: 4px 13px;
-      border-radius: 100px;
-      font-weight: 700;
-      white-space: nowrap;
-      height: fit-content;
-    }
-
-    .card-box p {
-      color: var(--text-2);
-      font-size: 0.92rem;
-      line-height: 1.75;
-      font-weight: 400;
-    }
-
-    /* ===== SKILLS ===== */
-    .skills-section { margin-bottom: 40px; }
-
-    .skills-category {
-      font-size: 0.8rem;
-      color: var(--lime);
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-      margin-top: 28px;
-    }
-
-    .skills-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .skill {
-      background: var(--surface);
-      padding: 9px 20px;
-      border-radius: 100px;
-      border: 1px solid var(--border);
-      font-size: 0.88rem;
-      font-weight: 700;
-    }
-
-    /* ===== CERTIFICATES ===== */
-    .certs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 14px;
-    }
-
-    .cert-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px 20px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .cert-icon {
-      width: 40px; height: 40px;
-      background: rgba(199,255,48,0.08);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      color: var(--lime);
-    }
-
-    .cert-card h3 { font-size: 0.92rem; font-weight: 700; margin-bottom: 2px; }
-    .cert-card p { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
-
-    /* ===== CONTACT ===== */
-    .contact-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 52px 44px;
-      max-width: 560px;
-      margin: auto;
-      text-align: center;
-    }
-
-    .contact-box h3 { font-size: 1.7rem; font-weight: 900; margin-bottom: 10px; }
-
-    .contact-box > p {
-      color: var(--muted);
-      margin-bottom: 26px;
-      font-size: 0.93rem;
-      font-weight: 400;
-    }
-
-    .contact-links {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 22px;
-      text-align: left;
-    }
-
-    .contact-link {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 13px 18px;
-      border-radius: 11px;
-      text-decoration: none;
-      color: var(--text);
-      font-size: 0.88rem;
-      font-weight: 600;
-      transition: border-color 0.2s, color 0.2s;
-      overflow-wrap: anywhere;
-    }
-
-    .contact-link:hover {
-      border-color: var(--lime);
-      color: var(--lime);
-    }
-
-    .contact-link .ext { margin-left: auto; color: var(--muted); flex-shrink: 0; }
-
-    .contact-link .icon {
-      width: 32px; height: 32px;
-      background: rgba(199,255,48,0.08);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--lime);
-      flex-shrink: 0;
-      transition: background 0.22s;
-    }
-
-    .contact-link:hover .icon { background: rgba(199,255,48,0.15); }
-
-    /* ===== FOOTER ===== */
-    footer {
-      text-align: center;
-      padding: 28px;
-      color: var(--muted);
-      font-size: 0.82rem;
-      font-weight: 600;
-      border-top: 1px solid var(--border);
-    }
-
-    footer .lime { color: var(--lime); }
-
-    /* ===== ANIMATIONS ===== */
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(18px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50%       { opacity: 0.25; }
-    }
-
-    .js .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-
-    .js .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-      }
-      .js .reveal { opacity: 1; transform: none; }
-    }
-
-    .sr-only {
-      position: absolute;
-      width: 1px; height: 1px;
-      padding: 0; margin: -1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
-    /* ===== RESPONSIVE ===== */
-    @media (max-width: 900px) {
-      .hero-inner {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 36px;
-      }
-
-      .hero-photo { display: flex; justify-content: center; order: -1; }
-      .photo-frame { width: 200px; height: 200px; }
-      .hero-btns { justify-content: center; }
-      .hero .hero-summary { margin-left: auto; margin-right: auto; }
-      .about-grid { grid-template-columns: 1fr; }
-      .about-info { align-items: center; }
-    }
-
-    @media (max-width: 768px) {
-      .navbar { padding: 16px 20px; }
-      .nav-links { display: none; }
-      .hamburger { display: flex; }
-      section { padding: 70px 20px; }
-      .card-header { flex-direction: column; align-items: flex-start; }
-      .contact-box { padding: 36px 22px; }
-      .hero { padding: 90px 20px 60px; }
-      .certs-grid { grid-template-columns: 1fr 1fr; }
-    }
-
-    @media (max-width: 420px) {
-      .hero h1 { font-size: 2rem; }
-      .hero-btns { flex-direction: column; align-items: stretch; }
-      .btn { justify-content: center; }
-      .certs-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bahgat Ayman",
+    "jobTitle": "Founder & Product Builder",
+    "url": "https://bahgatayma.me/",
+    "image": "https://bahgatayma.me/profile.jpg",
+    "email": "mailto:bahgatayman10@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Helwan University" },
+    "worksFor": [
+      { "@type": "Organization", "name": "Link Space", "url": "https://link-space.net" },
+      { "@type": "Organization", "name": "MindShift MENA" }
+    ],
+    "sameAs": ["https://linkedin.com/in/bahgatayman"]
+  }
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- NAVBAR -->
-  <nav class="navbar" aria-label="Main">
-    <a href="#top" class="logo">Bahgat</a>
-    <ul class="nav-links">
-      <li><a href="#top">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#certificates">Certificates</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-
-  <!-- MOBILE MENU -->
-  <div class="mobile-menu" id="mobileMenu">
-    <ul>
-      <li><a href="#top">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#certificates">Certificates</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-
-  <main>
-  <!-- HERO -->
-  <header class="hero" id="top">
-    <div class="hero-inner">
-      <div class="hero-text">
-        <div class="hero-badge">
-          <span class="dot" aria-hidden="true"></span>
-          Available for opportunities
-        </div>
-        <h1>Hi, I'm <span class="accent">Bahgat Ayman</span></h1>
-        <p class="hero-role">Product Manager · Front-end Developer · Founder</p>
-        <p class="hero-summary">Business Information Systems student at Helwan University with a 3.6 GPA. Experienced in leading cross-functional teams and translating business requirements into user-centered digital experiences.</p>
-        <div class="hero-btns">
-          <a href="mailto:bahgatayman10@gmail.com" class="btn primary">
-            <svg aria-hidden="true" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            Hire Me
-          </a>
-          <a href="Bahgat_CV.pdf" class="btn secondary" download>
-            <svg aria-hidden="true" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
-            Download CV
-          </a>
-        </div>
-      </div>
-
-      <!-- PROFILE PHOTO -->
-      <div class="hero-photo">
-        <div class="photo-frame">
-          <img src="profile.jpg" alt="Portrait of Bahgat Ayman" width="350" height="350" fetchpriority="high">
-        </div>
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main">
+        <a class="brand" href="#top" aria-label="Bahgat Ayman, back to top"><span class="brand-mark" aria-hidden="true"></span>Bahgat Ayman</a>
+        <ul class="nav-links" data-spy>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+        <a class="btn btn-ghost btn-sm" href="#contact">Let's connect</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg class="icon-open" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </nav>
+      <div class="mobile-nav" id="mobile-nav" data-spy>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a class="btn btn-primary" href="#contact">Let's connect</a>
       </div>
     </div>
   </header>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="reveal">
-      <p class="section-label">who i am</p>
-      <h2 class="section-title"><span class="title-bar"></span>About Me</h2>
-    </div>
-    <div class="about-grid reveal">
-      <div class="about-text">
-        <p>Business Information Systems student with a strong interest in Product Management and digital product development. Experienced in leading cross-functional teams, building web-based solutions, and translating business requirements into user-centered digital experiences.</p>
-        <p>Led a graduation project under NTI and currently developing <strong>LinkSpace</strong>, a workspace booking platform.</p>
-        <div class="about-info">
-          <div class="about-info-item">
-            <svg aria-hidden="true" width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-            Cairo, Egypt
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Bahgat Ayman · Founder &amp; Product Builder</p>
+            <h1 id="hero-title">I build businesses and the <em>products</em> that run them.</h1>
+            <p class="hero-lead">
+              I founded <strong>Link Space</strong>, a platform that helps people find and book coworking rooms in Cairo and gives workspace owners one dashboard to run their space. I also lead product work as a Product Manager at <strong>MindShift MENA</strong>.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">
+                Explore my work
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="#contact">Let's connect</a>
+            </div>
           </div>
-          <div class="about-info-item">
-            <svg aria-hidden="true" width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            <a href="mailto:bahgatayman10@gmail.com">bahgatayman10@gmail.com</a>
+          <figure class="hero-photo">
+            <img src="profile.jpg" alt="Portrait of Bahgat Ayman" width="700" height="700" fetchpriority="high">
+          </figure>
+        </div>
+
+        <div class="now" aria-label="Current roles">
+          <span class="now-label">Now</span>
+          <span class="now-item"><b>Founder</b> Link Space, since Sep 2025</span>
+          <span class="now-item"><b>Product Manager</b> MindShift MENA, since Jan 2026</span>
+          <span class="now-item"><b>Based in</b> Cairo, Egypt</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Work ===== -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Ventures &amp; selected work</p>
+            <h2 class="section-title" id="work-title">What I'm building</h2>
+          </div>
+          <p class="section-intro">One venture, two products: a marketplace for people who need a room, and an operating system for the spaces that rent them.</p>
+        </div>
+
+        <article class="venture reveal" aria-labelledby="ls-title">
+          <div>
+            <p class="venture-meta"><span>Founder</span><span>Sep 2025 – present</span><span>Cairo, Egypt</span></p>
+            <h3 id="ls-title">Link Space</h3>
+            <p class="venture-summary">Finding a room in a coworking space used to mean calling around to ask what's free and what it costs. Link Space puts every room, price and free time on one page and lets people book by the hour, while owners run bookings, customers and Wi-Fi access from one dashboard.</p>
+            <ul class="venture-sides">
+              <li><b>For people</b><span>Discover workspaces, compare rooms and book meeting rooms, offices, training rooms and studios online.</span></li>
+              <li><b>For owners</b><span>Rooms, pricing, availability, bookings, customers, hour packages and MikroTik internet sessions in one panel.</span></li>
+            </ul>
+            <div class="venture-links">
+              <a class="btn btn-primary" href="projects/link-space.html">
+                Read the case study
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="text-link" href="https://link-space.net" target="_blank" rel="noopener">
+                link-space.net<span class="sr-only"> (opens in a new tab)</span>
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+              </a>
+              <a class="text-link" href="https://panel.link-space.net" target="_blank" rel="noopener">
+                Owner panel<span class="sr-only"> (opens in a new tab)</span>
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="venture-visual">
+            <div class="shot-stack">
+              <img class="shot shot-back" src="assets/img/projects/link-space/customer-workspaces.jpg" width="1440" height="636" loading="lazy" alt="Link Space website: the list of coworking spaces in Cairo and Giza, filterable by area.">
+              <img class="shot shot-front" src="assets/img/projects/link-space/owner-dashboard-demo.jpg" width="1150" height="603" loading="lazy" alt="Link Space owner dashboard showing revenue, today's schedule, occupancy and available rooms, filled with sample data.">
+            </div>
+          </div>
+        </article>
+
+        <p class="more-work reveal">More case studies are in preparation.</p>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title" id="about-title">Between business and technology</h2>
+        </div>
+        <div class="about-body reveal">
+          <p>I study Business Information Systems at Helwan University, a degree that sits between how organisations work and how software works. My work has followed the same line.</p>
+          <p>I started by teaching: front-end development at MSP and programming at Innovation Area, mentoring students as they built their first real projects. I recruited and ran events with the HR team at IEEE Helwan, supported IT operations at Reefy Micro Finance, and led my graduation project team at NTI.</p>
+          <p>In September 2025 I founded <strong>Link Space</strong>. Booking a room in a Cairo coworking space still meant phone calls, and running a space meant handling the internet, the bookings and the bills in separate places. Link Space brings both sides onto one platform.</p>
+          <p>Since January 2026 I've also worked as a Product Manager at <strong>MindShift MENA</strong>, defining requirements, writing PRDs and working with development teams to improve user flows.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== What I do ===== -->
+    <section class="section" id="capabilities" aria-labelledby="cap-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">What I do</p>
+            <h2 class="section-title" id="cap-title">Strategy, product and the build, together</h2>
+          </div>
+          <p class="section-intro">I'm most useful where a business question has to become something a team can ship.</p>
+        </div>
+
+        <ol class="capabilities" role="list">
+          <li class="capability reveal">
+            <h3>Entrepreneurship &amp; business building</h3>
+            <div>
+              <p>Starting a venture from a real market problem: choosing who it serves, how the two sides meet and how it makes money.</p>
+              <p class="where"><b>Where:</b> Link Space — a two-sided product with plans that grow with each workspace.</p>
+            </div>
+          </li>
+          <li class="capability reveal">
+            <h3>Product management &amp; strategy</h3>
+            <div>
+              <p>Turning business needs into clear requirements and PRDs that development teams can build from.</p>
+              <p class="where"><b>Where:</b> MindShift MENA, Link Space.</p>
+            </div>
+          </li>
+          <li class="capability reveal">
+            <h3>Product discovery &amp; UX</h3>
+            <div>
+              <p>Requirement gathering and user flow design, so the next step is obvious for the person using the product.</p>
+              <p class="where"><b>Where:</b> improving user flows at MindShift MENA; the booking flow at Link Space.</p>
+            </div>
+          </li>
+          <li class="capability reveal">
+            <h3>Technology &amp; digital product development</h3>
+            <div>
+              <p>Hands-on with the web stack — HTML, CSS, JavaScript, Tailwind, PHP, Laravel and MySQL — so I can make technical trade-offs with engineers rather than around them.</p>
+              <p class="where"><b>Where:</b> NTI graduation project, teaching at MSP and Innovation Area.</p>
+            </div>
+          </li>
+          <li class="capability reveal">
+            <h3>Team leadership &amp; execution</h3>
+            <div>
+              <p>Leading cross-functional teams, mentoring students and keeping technical and non-technical people aligned on what's being built.</p>
+              <p class="where"><b>Where:</b> NTI graduation project, MSP, Innovation Area, IEEE Helwan.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Experience &amp; leadership</p>
+            <h2 class="section-title" id="exp-title">Where I've worked</h2>
+          </div>
+          <p class="section-intro">From teaching and student leadership to founding a company and managing products.</p>
+        </div>
+
+        <ol class="timeline" role="list">
+          <li class="role is-current reveal">
+            <span class="role-date">Jan 2026 – present</span>
+            <div>
+              <h3><span class="role-title">Product Manager</span><span class="role-org">MindShift MENA</span></h3>
+              <p>Defining product requirements, writing PRDs, collaborating with development teams and improving user flows to raise product performance and user satisfaction.</p>
+            </div>
+          </li>
+          <li class="role is-current reveal">
+            <span class="role-date">Sep 2025 – present</span>
+            <div>
+              <h3><span class="role-title">Founder</span><span class="role-org">Link Space</span></h3>
+              <p>Building a workspace booking platform and a management panel for coworking spaces. Leading product strategy, design and development from the ground up. <a class="text-link" href="projects/link-space.html">Case study</a></p>
+            </div>
+          </li>
+          <li class="role reveal">
+            <span class="role-date">Jul 2025 – Oct 2025</span>
+            <div>
+              <h3><span class="role-title">IT Intern</span><span class="role-org">Reefy Micro Finance</span></h3>
+              <p>Supported IT operations and contributed to internal digital solutions in a microfinance environment.</p>
+            </div>
+          </li>
+          <li class="role reveal">
+            <span class="role-date">Nov 2024 – Aug 2025</span>
+            <div>
+              <h3><span class="role-title">HR Member</span><span class="role-org">IEEE Helwan</span></h3>
+              <p>Coordinated recruitment, managed HR activities and organised events for the IEEE Helwan student branch.</p>
+            </div>
+          </li>
+          <li class="role reveal">
+            <span class="role-date">Oct 2024 – Aug 2025</span>
+            <div>
+              <h3><span class="role-title">Front-End Instructor</span><span class="role-org">MSP</span></h3>
+              <p>Taught HTML, CSS and JavaScript fundamentals and mentored students to build and ship front-end projects from scratch.</p>
+            </div>
+          </li>
+          <li class="role reveal">
+            <span class="role-date">Freelance</span>
+            <div>
+              <h3><span class="role-title">Programming Instructor</span><span class="role-org">Innovation Area</span></h3>
+              <p>Teaching programming fundamentals and mentoring students to build real-world projects and practical coding skills.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Skills &amp; technologies</p>
+            <h2 class="section-title" id="skills-title">The toolkit</h2>
+          </div>
+        </div>
+        <div class="skill-groups reveal">
+          <div class="skill-group">
+            <h3>Product &amp; business</h3>
+            <ul class="tags" role="list">
+              <li>Product management</li>
+              <li>PRD writing</li>
+              <li>Requirement gathering</li>
+              <li>Product thinking</li>
+              <li>User flow design</li>
+              <li>Problem solving</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Technology</h3>
+            <ul class="tags" role="list">
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>Tailwind CSS</li>
+              <li>Responsive design</li>
+              <li>PHP &amp; Laravel</li>
+              <li>MySQL</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Leadership &amp; collaboration</h3>
+            <ul class="tags" role="list">
+              <li>Leadership</li>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Mentoring &amp; teaching</li>
+              <li>Adaptability</li>
+            </ul>
           </div>
         </div>
       </div>
-      <div class="stat-grid">
-        <div class="stat-card"><div class="num">3.6</div><div class="lbl">GPA / 4.0</div></div>
-        <div class="stat-card"><div class="num">5+</div><div class="lbl">Roles held</div></div>
-        <div class="stat-card"><div class="num">4+</div><div class="lbl">Certificates</div></div>
-        <div class="stat-card"><div class="num">1</div><div class="lbl">Startup founded</div></div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="reveal">
-      <p class="section-label">work history</p>
-      <h2 class="section-title"><span class="title-bar"></span>Experience</h2>
-    </div>
-
-    <div class="card-box reveal">
-      <div class="card-header">
-        <div class="card-header-left">
-          <h3>Product Manager</h3>
-          <span class="card-date">Jan 2026 – Present</span>
+    <!-- ===== Education ===== -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Education &amp; learning</p>
+            <h2 class="section-title" id="edu-title">Education</h2>
+          </div>
         </div>
-        <span class="card-tag">Mindshift MENA</span>
-      </div>
-      <p>Defining product requirements, writing PRDs, collaborating with development teams, and improving user flows to enhance product performance and user satisfaction.</p>
-    </div>
-
-    <div class="card-box reveal">
-      <div class="card-header">
-        <div class="card-header-left">
-          <h3>Founder</h3>
-          <span class="card-date">Sep 2025 – Present</span>
-        </div>
-        <span class="card-tag">LinkSpace</span>
-      </div>
-      <p>Building LinkSpace, a workspace booking platform. Leading product strategy, design, and development from the ground up.</p>
-    </div>
-
-    <div class="card-box reveal">
-      <div class="card-header">
-        <div class="card-header-left">
-          <h3>Programming Instructor</h3>
-          <span class="card-date">Freelance</span>
-        </div>
-        <span class="card-tag">Innovation Area</span>
-      </div>
-      <p>Teaching programming fundamentals and mentoring students to build real-world projects and develop practical coding skills.</p>
-    </div>
-
-    <div class="card-box reveal">
-      <div class="card-header">
-        <div class="card-header-left">
-          <h3>IT Intern</h3>
-          <span class="card-date">Jul 2025 – Oct 2025</span>
-        </div>
-        <span class="card-tag">Reefy Micro Finance</span>
-      </div>
-      <p>Supported IT operations and contributed to internal digital solutions within a microfinance environment.</p>
-    </div>
-
-    <div class="card-box reveal">
-      <div class="card-header">
-        <div class="card-header-left">
-          <h3>HR Member</h3>
-          <span class="card-date">Nov 2024 – Aug 2025</span>
-        </div>
-        <span class="card-tag">IEEE Helwan</span>
-      </div>
-      <p>Managed human resources activities, coordinated recruitment, and organized events within the IEEE Helwan student branch.</p>
-    </div>
-
-    <div class="card-box reveal">
-      <div class="card-header">
-        <div class="card-header-left">
-          <h3>Front-End Instructor</h3>
-          <span class="card-date">Oct 2024 – Aug 2025</span>
-        </div>
-        <span class="card-tag">MSP</span>
-      </div>
-      <p>Teaching HTML, CSS, and JavaScript fundamentals, mentoring students to build and ship real-world front-end projects from scratch.</p>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="reveal">
-      <p class="section-label">what i know</p>
-      <h2 class="section-title"><span class="title-bar"></span>Skills</h2>
-    </div>
-
-    <div class="reveal">
-      <p class="skills-category">Product & Business</p>
-      <div class="skills-grid">
-        <span class="skill">Product Management</span>
-        <span class="skill">PRD Writing</span>
-        <span class="skill">Requirement Gathering</span>
-        <span class="skill">Product Thinking</span>
-        <span class="skill">User Flow Design</span>
-        <span class="skill">Problem Solving</span>
-      </div>
-
-      <p class="skills-category">Frontend Development</p>
-      <div class="skills-grid">
-        <span class="skill">HTML5</span>
-        <span class="skill">CSS3</span>
-        <span class="skill">JavaScript</span>
-        <span class="skill">Tailwind CSS</span>
-        <span class="skill">Responsive Design</span>
-      </div>
-
-      <p class="skills-category">Backend & Tools</p>
-      <div class="skills-grid">
-        <span class="skill">PHP</span>
-        <span class="skill">Laravel</span>
-        <span class="skill">MySQL</span>
-        <span class="skill">XAMPP</span>
-        <span class="skill">Git & GitHub</span>
-      </div>
-
-      <p class="skills-category">Soft Skills</p>
-      <div class="skills-grid">
-        <span class="skill">Communication</span>
-        <span class="skill">Teamwork</span>
-        <span class="skill">Adaptability</span>
-        <span class="skill">Leadership</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- CERTIFICATES -->
-  <section id="certificates">
-    <div class="reveal">
-      <p class="section-label">achievements</p>
-      <h2 class="section-title"><span class="title-bar"></span>Certificates</h2>
-    </div>
-    <div class="certs-grid reveal">
-      <div class="cert-card">
-        <div class="cert-icon">
-          <svg aria-hidden="true" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
-        </div>
-        <div>
-          <h3>Certified Trainer</h3>
-          <p>Training & Instruction</p>
+        <div class="edu-grid">
+          <article class="edu-main reveal">
+            <span class="role-date">Sep 2022 – present</span>
+            <h3>Business Information Systems (BIS)</h3>
+            <p>Helwan University, Zamalek campus, Cairo</p>
+            <dl class="edu-facts">
+              <div><dt>Cumulative GPA</dt><dd>3.6 / 4.0</dd></div>
+              <div><dt>Grade</dt><dd>Excellent (A)</dd></div>
+            </dl>
+          </article>
+          <div class="reveal">
+            <h3 class="sr-only">Certificates and programmes</h3>
+            <ul class="learning" role="list">
+              <li>Web Design <span>NTI · led graduation project</span></li>
+              <li>Certified Trainer <span>Training &amp; instruction</span></li>
+              <li>Summer Internship <span>CIB</span></li>
+              <li>Volunteer <span>ALX</span></li>
+            </ul>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="cert-card">
-        <div class="cert-icon">
-          <svg aria-hidden="true" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-        </div>
-        <div>
-          <h3>Web Design</h3>
-          <p>NTI</p>
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Let's build something.</h2>
+            <p>Founders, companies and collaborators: if you're working on a product or a venture and think I can help, email is the fastest way to reach me.</p>
+          </div>
+          <ul class="contact-list" role="list">
+            <li>
+              <a href="mailto:bahgatayman10@gmail.com">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <span><span class="label">Email</span>bahgatayman10@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/bahgatayman" target="_blank" rel="noopener">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                <span><span class="label">LinkedIn</span>in/bahgatayman<span class="sr-only"> (opens in a new tab)</span></span>
+                <svg class="arrow" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="Bahgat_CV.pdf" download>
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+                <span><span class="label">CV</span>Download PDF, 60 KB</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-
-      <div class="cert-card">
-        <div class="cert-icon">
-          <svg aria-hidden="true" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-        </div>
-        <div>
-          <h3>ALX Volunteer</h3>
-          <p>ALX Africa</p>
-        </div>
-      </div>
-
-      <div class="cert-card">
-        <div class="cert-icon">
-          <svg aria-hidden="true" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-        </div>
-        <div>
-          <h3>Summer Internship</h3>
-          <p>CIB Bank</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="reveal" style="text-align:center">
-      <p class="section-label">get in touch</p>
-      <h2 class="section-title" style="justify-content:center"><span class="title-bar"></span>Contact Me</h2>
-    </div>
-    <div class="contact-box reveal">
-      <h3>Let's work together</h3>
-      <p>Have a project in mind or just want to say hi? My inbox is always open.</p>
-      <div class="contact-links">
-        <a href="mailto:bahgatayman10@gmail.com" class="contact-link">
-          <span class="icon">
-            <svg aria-hidden="true" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </span>
-          bahgatayman10@gmail.com
-        </a>
-        <a href="https://linkedin.com/in/bahgatayman" target="_blank" rel="noopener" class="contact-link">
-          <span class="icon">
-            <svg aria-hidden="true" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </span>
-          LinkedIn Profile<span class="sr-only"> (opens in a new tab)</span>
-          <svg class="ext" aria-hidden="true" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></svg>
-        </a>
-      </div>
-      <a href="mailto:bahgatayman10@gmail.com" class="btn primary" style="width:100%; justify-content:center;">
-        Send a Message
-      </a>
-    </div>
-  </section>
+    </section>
   </main>
 
-  <footer>
-    Bahgat Ayman © 2026.
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Bahgat Ayman · Cairo, Egypt</span>
+      <ul class="footer-links" role="list">
+        <li><a href="projects/link-space.html">Link Space case study</a></li>
+        <li><a href="https://linkedin.com/in/bahgatayman" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </div>
   </footer>
 
-  <script>
-    const hamburger = document.getElementById('hamburger');
-    const mobileMenu = document.getElementById('mobileMenu');
-
-    function setMenu(open) {
-      hamburger.classList.toggle('open', open);
-      mobileMenu.classList.toggle('open', open);
-      hamburger.setAttribute('aria-expanded', String(open));
-    }
-
-    hamburger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
-    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-
-    document.addEventListener('click', (e) => {
-      if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) setMenu(false);
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
-        setMenu(false);
-        hamburger.focus();
-      }
-    });
-
-    const reveals = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry, i) => {
-        if (entry.isIntersecting) {
-          setTimeout(() => entry.target.classList.add('visible'), i * 80);
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08 });
-    reveals.forEach(el => observer.observe(el));
-
-    // Highlight the nav link for the section currently on screen
-    const navLinks = document.querySelectorAll('.nav-links a, .mobile-menu a');
-    const sections = document.querySelectorAll('section[id]');
-    let ticking = false;
-
-    function updateActiveLink() {
-      let current = '';
-      sections.forEach(sec => {
-        if (window.scrollY >= sec.offsetTop - 130) current = sec.id;
-      });
-      navLinks.forEach(link => {
-        if (current && link.getAttribute('href') === `#${current}`) link.setAttribute('aria-current', 'true');
-        else link.removeAttribute('aria-current');
-      });
-      ticking = false;
-    }
-
-    window.addEventListener('scroll', () => {
-      if (!ticking) { ticking = true; requestAnimationFrame(updateActiveLink); }
-    }, { passive: true });
-    updateActiveLink();
-  </script>
-
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) build settings.
+# docs/ holds internal project notes; keep them in the repo but off the public site.
+exclude:
+  - docs
