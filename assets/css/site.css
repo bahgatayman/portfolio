@@ -324,7 +324,7 @@ p, li, dd { text-wrap: pretty; }
    so its top sits level with the heading and its bottom with the actions. */
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(240px, 27vw, 360px);
+  grid-template-columns: minmax(0, 1fr) clamp(220px, 21vw, 282px);
   gap: clamp(32px, 5vw, 72px);
   align-items: center;
 }
@@ -362,37 +362,57 @@ p, li, dd { text-wrap: pretty; }
 .hero-lead { margin-top: var(--s-7); max-width: 54ch; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-8); }
 
-/* Portrait: no box around it, just the photo, a hairline and a caption */
-.hero-portrait { margin: 0; }
+/* Portrait: a compact personal ID card. Photo inside a dark card surface,
+   identity details integrated in the card footer, one subtle lime offset edge. */
+.hero-portrait { margin: 0 10px 10px 0; justify-self: end; width: min(100% - 10px, 272px); position: relative; isolation: isolate; }
+.id-card {
+  padding: 8px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #16181b 0%, var(--bg-2) 100%);
+  border: 1px solid var(--line-2);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 30px 60px -30px rgb(0 0 0 / 0.9);
+}
+/* offset edge: the lime accent, kept quiet */
+.id-card::before {
+  content: ""; position: absolute; z-index: -1;
+  inset: 0; translate: 10px 10px;
+  border-radius: 20px;
+  border: 1px solid rgb(199 255 48 / 0.24);
+  pointer-events: none;
+}
 .portrait-frame {
   position: relative;
-  border-radius: 20px;
+  aspect-ratio: 4 / 5;
+  border-radius: 12px;               /* 20 outer − 8 padding */
   overflow: hidden;
   background: var(--bg-3);
-  box-shadow: 0 40px 80px -40px rgb(0 0 0 / 0.9);
 }
 .portrait-frame::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
   box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.1);
 }
-.portrait-frame { aspect-ratio: 4 / 5; }
 /* the source photo has a stray bright row at its top edge: bleed it out of the frame */
 .portrait-frame img {
   width: 100%; height: calc(100% + 4px); margin-top: -2px; object-fit: cover; object-position: 50% 0;
-  filter: grayscale(0.2);
+  filter: grayscale(0.25);
   transition: filter var(--t-slow) var(--ease), scale var(--t-slow) var(--ease-out);
 }
 @media (hover: hover) and (pointer: fine) {
-  .hero-portrait:hover .portrait-frame img { filter: none; scale: 1.02; }
+  .hero-portrait:hover .portrait-frame img { filter: none; scale: 1.03; }
 }
-.hero-portrait figcaption {
+.id-meta {
   display: flex; align-items: center; justify-content: space-between; gap: var(--s-3);
-  margin-top: var(--s-4);
-  padding-top: var(--s-3);
-  border-top: 1px solid var(--line);
-  color: var(--text-2);
+  padding: 14px 8px 6px;
 }
-.hero-portrait figcaption b { color: var(--text); font-weight: 400; }
+.id-text { display: grid; gap: 3px; min-width: 0; }
+.id-text b {
+  font-family: var(--f-mono); font-weight: 400; font-size: 0.8125rem;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--text);
+}
+.id-text span {
+  font-family: var(--f-mono); font-size: 0.6875rem;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2);
+}
 
 /* Product index under the hero */
 .hero-index { margin-top: clamp(56px, 7vw, 104px); }
@@ -425,11 +445,9 @@ p, li, dd { text-wrap: pretty; }
   .hero-index li:first-child { grid-column: 1 / -1; }
 }
 @media (max-width: 760px) {
-  /* Stack: a compact portrait row first, then the copy */
-  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-7); }
-  .hero-portrait { order: -1; display: flex; align-items: center; gap: var(--s-4); }
-  .portrait-frame { width: 96px; flex: none; border-radius: 14px; box-shadow: none; }
-  .hero-portrait figcaption { flex-direction: column; align-items: flex-start; gap: 2px; margin: 0; padding: 0; border: 0; }
+  /* Stack: copy first, then the ID card, compact and centred */
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-9); }
+  .hero-portrait { justify-self: center; width: min(100% - 10px, 232px); }
   .hero-meta { margin-bottom: var(--s-5); }
   .hero-actions .btn { flex: 1 1 auto; }
 }
@@ -1139,8 +1157,9 @@ span.chip { color: var(--text-2); }
   animation: word-up 900ms var(--ease-out) both;
   animation-delay: calc(140ms + var(--i, 0) * 45ms);
 }
+.intro-play .hero-portrait { animation: intro-up 900ms var(--ease-out) 120ms both; }
 .intro-play .portrait-frame {
-  animation: mask-up 1100ms cubic-bezier(0.77, 0, 0.175, 1) 200ms both;
+  animation: mask-up 1100ms cubic-bezier(0.77, 0, 0.175, 1) 260ms both;
 }
 .intro-play .portrait-frame img {
   animation: settle 1500ms var(--ease-out) 200ms both;
@@ -1149,7 +1168,7 @@ span.chip { color: var(--text-2); }
 
 @keyframes intro-up { from { opacity: 0; translate: 0 14px; } to { opacity: 1; translate: 0 0; } }
 @keyframes word-up { from { translate: 0 110%; } to { translate: 0 0; } }
-@keyframes mask-up { from { clip-path: inset(100% 0 0 0 round 20px); } to { clip-path: inset(0 0 0 0 round 20px); } }
+@keyframes mask-up { from { clip-path: inset(100% 0 0 0 round 12px); } to { clip-path: inset(0 0 0 0 round 12px); } }
 @keyframes settle { from { scale: 1.14; } to { scale: 1; } }
 @keyframes pop-in { from { opacity: 0; scale: 0.9; translate: 0 8px; } to { opacity: 1; scale: 1; translate: 0 0; } }
 
@@ -1165,7 +1184,7 @@ span.chip { color: var(--text-2); }
 .role h3 { transition: color var(--t-fast) var(--ease); }
 
 @media (prefers-reduced-motion: reduce) {
-  .intro-play .intro, .intro-play .hero h1 .w > span, .intro-play .portrait-frame,
+  .intro-play .intro, .intro-play .hero h1 .w > span, .intro-play .hero-portrait, .intro-play .portrait-frame,
   .intro-play .portrait-frame img, .intro-play .wa-fab { animation: none; }
   .form-success .tick path { animation: none; stroke-dashoffset: 0; }
 }
