@@ -21,3 +21,23 @@ Tested with headless Chrome over the DevTools protocol, from local files.
 - Real phones and Safari; screen readers; keyboard-only walk-through end to end.
 - Social previews (need the site to be deployed).
 - 320px: the headless window would not go below 360px; layouts use single-column grids and wrap long strings, but confirm on a device.
+
+## V2 final polish (contact, WhatsApp, motion, sharing)
+
+Checked in headless Chrome. Form tests used a mocked `fetch`, so nothing was sent to FormSubmit.
+
+- [x] **Hero alignment:** the portrait is centred on the copy block. It is level with the heading at 1440 and 1920; at 390 it is a compact row above the heading.
+- [x] **Empty submit:** three inline errors appear, `aria-invalid` is set, and focus moves to Name.
+- [x] **Invalid mobile number:** shows an error and focuses the field.
+- [x] **Duplicate prevention:** three rapid submits produce one request, the button is disabled and reads "Sending…".
+- [x] **Network failure:** the alert appears with email and WhatsApp fallbacks, the text is kept and the button is re-enabled.
+- [x] **Success (mocked):** the confirmation is shown and focused, the form is reset, and "Send another" restores the form.
+- [x] **Honeypot:** no request is sent.
+- [x] **Without JS:** all content is visible and the form posts natively.
+- [x] **Reduced motion:** no intro classes, no running animations, no hidden reveals.
+- [x] **WhatsApp:** the URL is correct on all four pages, the button is hidden while the mobile menu is open, and it doesn't cover the footer on mobile.
+- [x] **Metadata:** `og:image` and `twitter:card` are present on all four pages.
+- [x] **Overflow and console:** no horizontal overflow and no console errors at 360, 768, 1024 and 1440 on all four pages.
+- [ ] **Real FormSubmit delivery:** needs activation after deploy (see CONTACT_AND_SHARING.md).
+- [ ] **Live link previews:** WhatsApp, Facebook and LinkedIn, after deploy.
+- [ ] **Real devices:** iOS Safari and Android Chrome, plus a screen-reader pass.
