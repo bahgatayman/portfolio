@@ -236,12 +236,10 @@ p, li, dd { text-wrap: pretty; }
   margin-right: auto;
   min-height: 44px;
 }
-.brand-mark {
-  width: 10px; height: 10px; border-radius: 2px;
-  background: var(--accent);
-  transition: rotate var(--t-slow) var(--ease-out);
-}
-.brand:hover .brand-mark { rotate: 90deg; }
+/* Same mark as the tab icon (assets/img/favicon.svg) */
+.brand-mark { width: 32px; height: 32px; flex: none; display: block; }
+.brand-dot { transform-box: fill-box; transform-origin: center; transition: rotate var(--t-slow) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .brand:hover .brand-dot { rotate: 90deg; } }
 
 .nav-links { display: flex; gap: var(--s-1); list-style: none; }
 .nav-links a {
