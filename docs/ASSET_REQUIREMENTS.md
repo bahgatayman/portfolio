@@ -19,7 +19,7 @@ Privacy note: `team-hub/tasks.jpg` shows a truncated `bahgatayman10@g…` in the
 ## Still needed
 | Project | To build or complete its case study |
 |---|---|
-| **Darpe Tender** | 3–6 screenshots of the product; a short description in your words; your timeline; what you owned as PM; any shareable outcome |
+| **Darpe Tender** | 3–6 screenshots of the product; a short description in your words; your timeline; what you built as a developer (features, stack); any shareable outcome |
 | **Ehgezly** | Prototype screens (Figma or app); the problem you saw; timeline; why it stopped or where it stands |
 | **EduShift AI** | A simulation in progress, the progress/measurement view, a course page; your timeline; 2–3 product decisions you made; public link if any |
 | **Team Hub** | Optional: leads list/board and commission screens |

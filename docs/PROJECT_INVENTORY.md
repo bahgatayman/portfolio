@@ -5,7 +5,7 @@
 | **Link Space** | Coworking marketplace (link-space.net) + owner operating platform (panel.link-space.net) | Founder, Sep 2025 – present | Live sites; 6 public screenshots; 8 owner-panel screenshots from the demo workspace (added by Bahgat) | Feature on homepage + full case study |
 | **Team Hub** | Link Space's internal workspace: leads/CRM, tasks, meetings, commission, intern program, founder analytics | Founder, built it for the Link Space team | 3 screenshots from a test environment (sample people) | Card + case study |
 | **EduShift AI** | Simulation-based learning platform. Tagline "Simulate Decisions. Measure Progress." | Product Manager at MindShift MENA | Logo; 1 screenshot of the simulation library | Card + short case study |
-| **Darpe Tender** | Tenders & grants product of DARPE (darpe.me, "Development Aid Market of the Middle East") | Product Manager | Logo only; darpe.me is live | Card linking to darpe.me |
+| **Darpe Tender** | Tenders & grants product of DARPE (darpe.me, "Development Aid Market of the Middle East") | Software Developer, freelance for DARPE (corrected by Bahgat 10 Dec) | Logo only; darpe.me is live | Card linking to darpe.me |
 | **Ehgezly** | Sports-field booking app concept. Tagline "Book your field." | Founder, concept / prototype stage | Logo only | Card, no link |
 | NTI graduation project | Web design programme project | Team lead | Mentioned in CV only | Mentioned in capabilities/education |
 

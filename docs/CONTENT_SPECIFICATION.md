@@ -29,7 +29,7 @@ Darpe Tender and Ehgezly have cards only: a logo is not enough for an honest cas
 3. **Link Space decisions 05–06** (charts readable as tables; full Arabic) are read from the panel screenshots.
 4. **EduShift AI "My role"** reuses your CV's MindShift MENA description. Replace with EduShift-specific work.
 5. **EduShift AI "Languages"** says "English, with a language switch". Confirm whether Arabic is supported.
-6. **Darpe Tender description**: "the tenders and grants product of DARPE". Confirm the wording and whether the PM role was through MindShift MENA.
+6. **Darpe Tender description**: "the tenders and grants product of DARPE". Role is freelance Software Developer (corrected). Confirm the description and the dates of the freelance work.
 7. **Ehgezly**: "an app concept for finding and booking sports fields", "Concept & prototype". Confirm.
 8. **Link Space "Who it's for"** lists freelancers, teams, trainers and creators, inferred from the room types.
 9. **Spelling**: Ehgezly (logo) vs Ehgazly (brief).
