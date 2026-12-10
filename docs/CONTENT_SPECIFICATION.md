@@ -1,44 +1,35 @@
-# Content specification
+# Content specification (updated 10 Dec 2026)
 
-Every statement on the site must trace to a source. Sources: **CV** (`Bahgat_CV.pdf`), **Old** (previous `index.html`), **LS** (link-space.net), **LSP** (panel.link-space.net), **Brief** (the v2 task brief).
+Rule: every claim comes from a public page, the CV, Bahgat's own answers, or what a screenshot visibly shows. Demo/test data is labelled.
 
 ## Homepage (`index.html`)
+| Section | Content | Source |
+|---|---|---|
+| Hero | "I build businesses and the *products* that run them." + one-sentence intro + 2 CTAs | Brief, CV |
+| Product index | 5 products with role, linking to case studies or cards | Bahgat's answers |
+| 01 Work | Link Space feature (two sides), then cards for Team Hub, EduShift AI, Darpe Tender, Ehgezly | Sites, screenshots, answers |
+| 02 About | Statement + 3 short paragraphs + 4 facts | CV |
+| 03 What I do | Five value areas, each with "Seen in" project links | Brief's five areas, CV |
+| 04 Experience | Six roles as a ledger, with project links | CV |
+| 05 Background | Education (GPA 3.6, Excellent) + toolkit | CV |
+| 06 Contact | Email, LinkedIn, CV | CV |
 
-| # | Section | Content | Source |
-| --- | --- | --- | --- |
-| A | Hero | Eyebrow "Bahgat Ayman · Founder & Product Builder"; H1 "I build businesses and the products that run them."; lead naming Link Space and MindShift MENA; CTAs *Explore my work* → `#work`, *Let's connect* → `#contact`; "Now" strip with current roles and city | Brief, CV |
-| C | Work | Featured Link Space card: role, dates, problem/solution summary, two sides, links to case study, site and panel; two real screenshots | CV, LS, LSP |
-| B | About | Four paragraphs: degree → teaching & student leadership → founding Link Space → PM at MindShift | CV, Old, LS |
-| E | What I do | Five capabilities, each with a one-line description and a "Where" line naming the role that proves it | CV, Old |
-| D | Experience | Six roles with dates and descriptions | CV, Old |
-| F | Skills | Product & business · Technology · Leadership & collaboration | CV, Old |
-| G | Education | BIS Helwan, GPA, grade; certificates/programmes | CV |
-| H | Contact | Email, LinkedIn, CV download | CV, Old |
+## Case studies
+| Page | Sections | Evidence |
+|---|---|---|
+| `projects/link-space.html` | Intro, Overview, Problem, Who it's for, Vision & strategy, My role, The product, 7-step walkthrough, 6 decisions, Where it stands, Links, Related | Live sites + owner-panel demo screenshots |
+| `projects/team-hub.html` | Intro, Overview, Why it exists, Who uses it, My role, 4 decisions, The product, Walkthrough, Where it stands, Related | Screenshots (test data), Bahgat's confirmation |
+| `projects/edushift-ai.html` | Intro, Overview, Opportunity, Who it's for, My role, The product, Related | Logo tagline, one screenshot, CV role description |
 
-Section order puts Work before About: the brief's priority is proof of building, and the hero already introduces the person.
-
-## Case study (`projects/link-space.html`)
-
-| # | Brief item | Section on page |
-| --- | --- | --- |
-| 1–2 | Cover, name, category | Hero: name, "Marketplace & SaaS for coworking spaces", cover screenshot |
-| 3 | Role | Facts row + 01 Overview & my role |
-| 4 | Overview | 01 |
-| 5 | Problem | 02, with before/after comparison taken from LS/about |
-| 6 | Vision & strategy | 03, mission quote + three strategic choices |
-| 7 | Solution & features | 04, customer side vs owner side |
-| 8 | My contribution | 05 |
-| 9 | Challenges & decisions | 06, four product decisions visible in the live product |
-| 10 | Outcome | 07, only verifiable facts (live, areas, plans) |
-| 11 | Screenshots | 08, captioned with capture date; demo data labelled |
-| 12 | Links | 09 |
-| 13 | Navigation | Back to all work + contact |
+Darpe Tender and Ehgezly have cards only: a logo is not enough for an honest case study.
 
 ## Needs confirmation from Bahgat
-These are written carefully from the evidence but should be confirmed or replaced with your own words:
-
-1. **Case study 05 "My contribution"** — the split between strategy, design and development is inferred from "Leading product strategy, design, and development from the ground up" (Old). Did you write code yourself? Lead a team? How big?
-2. **Case study 06 "Decisions"** — the *decisions* are visible in the product; the one-line *reasons* are reasonable readings, not quotes. Replace with the real reasoning where it differs.
-3. **Admin dashboard, coupons, reviews** — from the brief, not visible on public pages.
-4. **What I do 01** — "a two-sided product with plans that grow with each workspace" relies on LSP pricing.
-5. **Outcome** — no usage, revenue or customer numbers are shown. Add only real, shareable figures (e.g. number of spaces onboarded, bookings to date).
+1. **Team Hub "Why it exists"** frames the team as members and interns working field visits, calls, demos and proposals. This is read from the screenshots (lead source "Field visit", "Intern Program", pipeline stages). Correct it if the team works differently.
+2. **Team Hub decisions** are described from what the product visibly does. Add your reasoning if it differs.
+3. **Link Space decisions 05–06** (charts readable as tables; full Arabic) are read from the panel screenshots.
+4. **EduShift AI "My role"** reuses your CV's MindShift MENA description. Replace with EduShift-specific work.
+5. **EduShift AI "Languages"** says "English, with a language switch". Confirm whether Arabic is supported.
+6. **Darpe Tender description**: "the tenders and grants product of DARPE". Confirm the wording and whether the PM role was through MindShift MENA.
+7. **Ehgezly**: "an app concept for finding and booking sports fields", "Concept & prototype". Confirm.
+8. **Link Space "Who it's for"** lists freelancers, teams, trainers and creators, inferred from the room types.
+9. **Spelling**: Ehgezly (logo) vs Ehgazly (brief).

@@ -4,28 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Link Space case study — Bahgat Ayman</title>
-  <meta name="description" content="How Link Space connects people who need a room with coworking spaces in Cairo: a booking marketplace plus an owner panel for rooms, bookings, customers and Wi-Fi. Case study by founder Bahgat Ayman.">
+  <meta name="description" content="How Bahgat Ayman built Link Space: a marketplace for booking coworking rooms by the hour, and the platform workspace owners use to run bookings, sessions, customers and Wi-Fi.">
   <link rel="canonical" href="https://bahgatayma.me/projects/link-space.html">
   <meta name="theme-color" content="#08090a">
 
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Bahgat Ayman">
-  <meta property="og:title" content="Link Space — case study">
-  <meta property="og:description" content="A booking marketplace and an operating system for coworking spaces in Cairo.">
+  <meta property="og:title" content="Link Space — a case study by Bahgat Ayman">
+  <meta property="og:description" content="A coworking marketplace and the operating platform behind it: two sides of one product.">
   <meta property="og:url" content="https://bahgatayma.me/projects/link-space.html">
   <meta property="og:image" content="https://bahgatayma.me/assets/img/projects/link-space/customer-home.jpg">
-  <meta property="og:image:alt" content="The Link Space home page: Find the right space to work.">
+  <meta property="og:image:alt" content="Link Space home page: Find the right space to work.">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=Instrument+Serif:ital@1&display=swap">
   <link rel="stylesheet" href="../assets/css/site.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
-
-<body>
+<body class="cs" style="--project: #5b7ff0">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -36,284 +35,392 @@
           <li><a href="../index.html#work" aria-current="page">Work</a></li>
           <li><a href="../index.html#about">About</a></li>
           <li><a href="../index.html#experience">Experience</a></li>
-          <li><a href="../index.html#education">Education</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
         </ul>
-        <a class="btn btn-ghost btn-sm" href="../index.html#contact">Let's connect</a>
+        <a class="btn btn-primary btn-sm" href="mailto:bahgatayman10@gmail.com">Email me</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
-          <svg class="icon-open" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-          <svg class="icon-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          <svg class="icon-open" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+          <svg class="icon-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
       </nav>
       <div class="mobile-nav" id="mobile-nav">
         <a href="../index.html#work" aria-current="page">Work</a>
         <a href="../index.html#about">About</a>
         <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#education">Education</a>
-        <a class="btn btn-primary" href="../index.html#contact">Let's connect</a>
+        <a href="../index.html#contact">Contact</a>
+        <a class="btn btn-primary" href="mailto:bahgatayman10@gmail.com">Email me</a>
       </div>
     </div>
   </header>
 
   <main id="main">
     <article>
-
-      <!-- 1–2. Cover, name, category -->
+      <!-- Introduction -->
       <header class="cs-hero">
         <div class="container">
           <a class="breadcrumb" href="../index.html#work">
-            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
             All work
           </a>
-          <p class="eyebrow">Case study · Marketplace &amp; SaaS for coworking spaces</p>
-          <h1>Link Space</h1>
-          <p class="lead">A platform that helps people discover and book coworking rooms by the hour, and gives workspace owners one dashboard to run rooms, bookings, customers and internet access.</p>
-
-          <dl class="cs-facts">
-            <div><dt>My role</dt><dd>Founder</dd></div>
-            <div><dt>Timeline</dt><dd>Sep 2025 – present</dd></div>
-            <div><dt>Market</dt><dd>Coworking spaces, Cairo &amp; Giza</dd></div>
-            <div>
-              <dt>Live</dt>
-              <dd><a href="https://link-space.net" target="_blank" rel="noopener">link-space.net<span class="sr-only"> (opens in a new tab)</span></a><br>
-                  <a href="https://panel.link-space.net" target="_blank" rel="noopener">panel.link-space.net<span class="sr-only"> (opens in a new tab)</span></a></dd>
+          <div class="cs-title-row">
+            <div class="cs-title">
+              <p class="pc-type meta">Case study 01 · Marketplace + SaaS</p>
+              <h1><img src="../assets/img/projects/link-space/logo-icon.jpg" alt="" width="256" height="256">Link Space</h1>
+              <p class="lead">A marketplace where people book coworking rooms by the hour, and the platform owners use to run the space behind them. <em>Two sides of one product.</em></p>
             </div>
-          </dl>
-
-          <figure class="cs-cover figure">
-            <img class="shot" src="../assets/img/projects/link-space/customer-home.jpg" width="1440" height="900" fetchpriority="high" alt="Link Space home page with the headline “Find the right space to work” and an Explore workspaces button.">
-            <figcaption><b>link-space.net</b> — the customer home page. Screenshot of the live site, 9 Dec 2026.</figcaption>
+            <dl class="cs-facts">
+              <div><dt>Role</dt><dd>Founder</dd></div>
+              <div><dt>Timeline</dt><dd>Sep 2025 – present</dd></div>
+              <div><dt>Market</dt><dd>Coworking spaces in Cairo &amp; Giza</dd></div>
+              <div><dt>Platforms</dt><dd>Web, mobile web · English &amp; Arabic</dd></div>
+              <div><dt>Live</dt><dd><a href="https://link-space.net" target="_blank" rel="noopener">link-space.net<span class="sr-only"> (opens in a new tab)</span></a><br><a href="https://panel.link-space.net" target="_blank" rel="noopener">panel.link-space.net<span class="sr-only"> (opens in a new tab)</span></a></dd></div>
+            </dl>
+          </div>
+          <figure class="cs-cover">
+            <div class="frame"><img src="../assets/img/projects/link-space/customer-home.jpg" width="1440" height="900" fetchpriority="high" alt="Link Space home page with the headline “Find the right space to work” and an Explore workspaces button."></div>
           </figure>
+          <p class="cs-cover-cap">link-space.net, the customer home page. Screenshot of the live site, December 2026.</p>
         </div>
       </header>
 
-      <!-- 3–4. Role & overview -->
-      <section class="cs-section" aria-labelledby="overview">
-        <div class="container cs-grid">
-          <h2 id="overview"><span class="num">01</span>Overview &amp; my role</h2>
-          <div class="prose reveal">
-            <p>Link Space is two products built around the same inventory of rooms. <strong>link-space.net</strong> is where people find a coworking space, compare its rooms and book one by the hour. <strong>Link Space Panel</strong> is where the owner of that space manages the rooms, prices, availability, bookings, customers and Wi-Fi access behind it.</p>
-            <p>I founded Link Space in September 2025 and lead it end to end: product strategy, the design of both experiences and the direction of development, from the first version onwards.</p>
-          </div>
-        </div>
-      </section>
+      <div class="container cs-layout">
+        <nav class="toc" aria-label="On this page">
+          <span class="meta">On this page</span>
+          <ol data-spy>
+            <li><a href="#overview"><span>01</span>Overview</a></li>
+            <li><a href="#problem"><span>02</span>Problem</a></li>
+            <li><a href="#users"><span>03</span>Who it's for</a></li>
+            <li><a href="#strategy"><span>04</span>Vision &amp; strategy</a></li>
+            <li><a href="#role"><span>05</span>My role</a></li>
+            <li><a href="#product"><span>06</span>The product</a></li>
+            <li><a href="#walkthrough"><span>07</span>Walkthrough</a></li>
+            <li><a href="#decisions"><span>08</span>Decisions</a></li>
+            <li><a href="#status"><span>09</span>Where it stands</a></li>
+            <li><a href="#links"><span>10</span>Links</a></li>
+          </ol>
+        </nav>
 
-      <!-- 5. Problem / opportunity -->
-      <section class="cs-section" aria-labelledby="problem">
-        <div class="container cs-grid">
-          <h2 id="problem"><span class="num">02</span>The problem</h2>
-          <div class="prose reveal">
-            <p>Finding a room for a client meeting, a workshop or a few hours of focused work usually meant calling spaces one by one: which rooms do you have, is one free at 10, how much is it? The price was often learned at the door.</p>
-            <p>On the other side, a coworking space runs on several moving parts that rarely live in one place: room bookings, walk-in sessions billed by the hour, prepaid hour packages, the products sold at the counter and the router that decides who gets internet access. Managing that router often means command-line work that most owners don't want to do.</p>
-            <div class="compare">
+        <div>
+          <section class="cs-block" aria-labelledby="overview">
+            <header><p class="kicker"><span class="num">01</span>Overview</p><h2 id="overview">One inventory of rooms, <em>two products</em> around it</h2></header>
+            <div class="prose reveal">
+              <p><strong>link-space.net</strong> is where people find a coworking space, compare its rooms and book one by the hour. The <strong>Link Space panel</strong> is where the owner of that space manages everything behind the booking: rooms and prices, the calendar, people working in the space right now, customers, payments and the Wi-Fi router.</p>
+              <p>The two are one system. The rooms, prices and free times a customer sees are the ones the owner keeps up to date in the panel every day.</p>
+            </div>
+          </section>
+
+          <section class="cs-block" aria-labelledby="problem">
+            <header><p class="kicker"><span class="num">02</span>Problem</p><h2 id="problem">Booking a room meant <em>phone calls</em>; running a space meant five tools</h2></header>
+            <div class="prose reveal">
+              <p>Finding a room for a client meeting, a workshop or a few hours of focused work usually meant calling spaces one by one: which rooms do you have, is one free at 10, how much is it? The price was often learned at the door.</p>
+              <p>Behind the counter, a coworking space runs on parts that rarely live in one place: room bookings, walk-in sessions billed by the hour, prepaid hour packages, coffee sold at the counter, and the router that decides who gets internet access. Managing that router often means command-line work most owners don't want to do.</p>
+            </div>
+            <div class="duo reveal">
               <div>
-                <h3>Without one place to look</h3>
+                <span class="meta">Before</span>
+                <h3>No single place to look</h3>
                 <ul>
                   <li>Calling around to learn which rooms a space has</li>
                   <li>Asking whether a room is free at the time you need</li>
                   <li>Learning the price at the door</li>
+                  <li>Bookings, sessions, bills and Wi-Fi managed separately</li>
                 </ul>
               </div>
-              <div>
-                <h3>With Link Space</h3>
+              <div class="is-accent">
+                <span class="meta">With Link Space</span>
+                <h3>One place on each side</h3>
                 <ul>
                   <li>Every room on one page, with type, capacity, photos and price</li>
-                  <li>Free start times for the day you pick</li>
-                  <li>The total and the cancellation policy before you book</li>
+                  <li>Free start times for the day you pick, and the total before you book</li>
+                  <li>Owners see bookings, live sessions and revenue together</li>
+                  <li>Wi-Fi speed set per customer from the panel</li>
                 </ul>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+          </section>
 
-      <!-- 6. Vision & strategy -->
-      <section class="cs-section" aria-labelledby="vision">
-        <div class="container cs-grid">
-          <h2 id="vision"><span class="num">03</span>Vision &amp; strategy</h2>
-          <div class="prose reveal">
-            <blockquote>
+          <section class="cs-block" aria-labelledby="users">
+            <header><p class="kicker"><span class="num">03</span>Who it's for</p><h2 id="users">Two kinds of customer</h2></header>
+            <div class="duo reveal" style="margin-top: 0">
+              <div>
+                <span class="meta">Marketplace · link-space.net</span>
+                <h3>People who need a room for a few hours</h3>
+                <ul>
+                  <li>Freelancers and teams who need a meeting room or private office</li>
+                  <li>Trainers booking a training room for a workshop</li>
+                  <li>Creators booking a studio</li>
+                </ul>
+              </div>
+              <div>
+                <span class="meta">Panel · panel.link-space.net</span>
+                <h3>Owners and managers of coworking spaces</h3>
+                <ul>
+                  <li>Running rooms, a shared hall and walk-in customers</li>
+                  <li>Selling hour packages and products at the counter</li>
+                  <li>Managing one or more workspaces, in English or Arabic</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="cs-block" aria-labelledby="strategy">
+            <header><p class="kicker"><span class="num">04</span>Vision &amp; strategy</p><h2 id="strategy">Give owners the tool they run on, and the marketplace <em>stays accurate</em></h2></header>
+            <blockquote class="pull reveal">
               “To connect people with the right workspaces by making it easy to discover, compare and book spaces for work, meetings, learning and creativity — while helping workspace owners reach more customers and grow their businesses.”
-              <cite>Link Space mission, link-space.net/about</cite>
+              <cite>Link Space mission · link-space.net/about</cite>
             </blockquote>
-            <p>The strategy follows from that sentence: a marketplace only works if spaces keep their rooms, prices and free times up to date. So instead of asking owners to maintain one more listing, Link Space gives them the tool they run their space with. The availability customers see comes from the same panel the owner uses every day.</p>
-            <ul>
-              <li><strong>Two sides, one inventory.</strong> The marketplace brings owners customers; the panel makes the marketplace's data accurate.</li>
-              <li><strong>Start free, grow with the space.</strong> Panel plans are priced by the number of active customers: free up to 100, then Starter (500), Scale (3,000) and Enterprise beyond that.</li>
-              <li><strong>Built for the local market.</strong> Prices in EGP, times in Cairo time, and a panel that works in both English and Arabic.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- 7. Solution & key features -->
-      <section class="cs-section" aria-labelledby="solution">
-        <div class="container cs-grid">
-          <h2 id="solution"><span class="num">04</span>Solution &amp; key features</h2>
-          <div class="prose reveal">
-            <p>Both sides are designed around the moments where a booking usually goes wrong: not knowing what's free, not knowing the price, and not knowing what happens if plans change.</p>
-            <div class="feature-cols">
-              <div>
-                <h3>For people booking a room</h3>
-                <p class="sub">link-space.net</p>
-                <ul class="feature-list" role="list">
-                  <li><b>Discover by area</b>Browse coworking spaces by city and area, with photos and locations.</li>
-                  <li><b>Compare rooms</b>Meeting rooms, training rooms, private offices and studios, by type, capacity and price.</li>
-                  <li><b>Book by the hour</b>Pick a date, choose a free start time and review the total before continuing.</li>
-                  <li><b>Clear policies</b>Each space's cancellation policy is shown before paying, and refunds are shown before you confirm a cancellation.</li>
-                  <li><b>Everything in My bookings</b>Status, calendar export, cancellation, and reporting a problem after a visit.</li>
-                </ul>
-              </div>
-              <div>
-                <h3>For workspace owners</h3>
-                <p class="sub">panel.link-space.net</p>
-                <ul class="feature-list" role="list">
-                  <li><b>Dashboard</b>Revenue, today's schedule, occupancy, available rooms and bookings that need attention.</li>
-                  <li><b>Rooms, pricing &amp; availability</b>Define workspaces and rooms with their own photos, prices and free times.</li>
-                  <li><b>Bookings &amp; live sessions</b>Manage bookings and see everyone in the space right now, with running timers and bills.</li>
-                  <li><b>Customers &amp; hour packages</b>Pay-as-you-go customers and prepaid hour packs, plus coupons and reviews.</li>
-                  <li><b>Internet management</b>Connect a MikroTik router through its API to control customer Wi-Fi access and speed profiles, without command-line work.</li>
-                  <li><b>Money &amp; team</b>Products, financials, expenses, staff and settings; each space's data kept separate in a multi-tenant setup.</li>
-                </ul>
-              </div>
+            <div class="prose reveal">
+              <p>A marketplace only works if spaces keep their rooms, prices and free times up to date. Instead of asking owners to maintain one more listing, Link Space gives them the system they run their space with, so the availability customers see is a by-product of daily work.</p>
+              <ul>
+                <li><strong>Two sides, one inventory.</strong> The marketplace brings owners customers; the panel keeps the marketplace's data accurate.</li>
+                <li><strong>Start free, grow with the space.</strong> Panel plans are priced by active customers: free up to 100, then Starter (500), Scale (3,000) and Enterprise.</li>
+                <li><strong>Built for the local market.</strong> Prices in EGP, times in Cairo time, and a panel in English and Arabic.</li>
+              </ul>
             </div>
-            <p>A platform admin dashboard sits above both sides to manage the spaces on the platform.</p>
-          </div>
-        </div>
-      </section>
+          </section>
 
-      <!-- 8. My contribution -->
-      <section class="cs-section" aria-labelledby="contribution">
-        <div class="container cs-grid">
-          <h2 id="contribution"><span class="num">05</span>My contribution</h2>
-          <div class="prose reveal">
-            <ul>
-              <li><strong>Founded the venture</strong> and defined who it serves: people who need a room for a few hours, and the spaces that rent rooms.</li>
-              <li><strong>Product strategy</strong>: the two-product model, the customer-based pricing for the panel and what is (and isn't) bookable online.</li>
-              <li><strong>Product &amp; UX design</strong> of the customer booking flow and the owner panel.</li>
-              <li><strong>Development direction</strong> from the ground up, drawing on my own background in PHP, Laravel, MySQL and front-end development.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
+          <section class="cs-block" aria-labelledby="role">
+            <header><p class="kicker"><span class="num">05</span>My role</p><h2 id="role">Founder, end to end</h2></header>
+            <div class="prose reveal">
+              <ul>
+                <li><strong>Founded the venture</strong> and defined who it serves: people who need a room for a few hours, and the spaces that rent rooms.</li>
+                <li><strong>Product strategy:</strong> the two-product model, customer-based pricing for the panel, and what is (and isn't) bookable online.</li>
+                <li><strong>Product and UX design</strong> of the customer booking flow and the owner panel.</li>
+                <li><strong>Development direction</strong> from the ground up, drawing on my background in PHP, Laravel, MySQL and front-end development.</li>
+              </ul>
+            </div>
+          </section>
 
-      <!-- 9. Challenges & decisions -->
-      <section class="cs-section" aria-labelledby="decisions">
-        <div class="container cs-grid">
-          <h2 id="decisions"><span class="num">06</span>Decisions that shaped the product</h2>
-          <div class="reveal">
-            <ul class="decisions" role="list">
-              <li class="decision">
-                <h3>Book rooms online; keep shared seats at the venue</h3>
-                <p>Online booking covers meeting rooms, training rooms, studios and private offices. Shared seats are booked at the workspace itself, so the marketplace focuses on the rooms people actually plan ahead for.</p>
-              </li>
-              <li class="decision">
-                <h3>Show the money before the commitment</h3>
-                <p>The total is calculated and shown before booking, each space's cancellation policy is visible up front, and a refund is shown before a cancellation is confirmed.</p>
-              </li>
-              <li class="decision">
-                <h3>Treat the internet as part of the product</h3>
-                <p>A coworking space sells access as much as it sells chairs. Connecting the panel to the space's MikroTik router puts Wi-Fi access, sessions and billing in the same place as the bookings.</p>
-              </li>
-              <li class="decision">
-                <h3>Price by the size of the space</h3>
-                <p>Plans scale with active customers, starting with a free tier, so a small space can start without a large upfront cost.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
+          <section class="cs-block" aria-labelledby="product">
+            <header><p class="kicker"><span class="num">06</span>The product</p><h2 id="product">What each side can do</h2></header>
+            <div class="reveal">
+              <h3 class="features-title">For people booking a room <span class="meta">link-space.net</span></h3>
+              <ul class="features" role="list">
+                <li><b>Discover by area</b>Coworking spaces by city and area, with photos and locations.</li>
+                <li><b>Compare rooms</b>Meeting rooms, training rooms, private offices and studios by type, capacity and price.</li>
+                <li><b>Book by the hour</b>Pick a date and a free start time, and see the total before continuing.</li>
+                <li><b>Clear policies</b>Each space's cancellation policy before paying; the refund before confirming a cancellation.</li>
+                <li><b>My bookings</b>Status, calendar export, cancellation, and reporting a problem after a visit.</li>
+              </ul>
+              <h3 class="features-title">For workspace owners <span class="meta">panel.link-space.net</span></h3>
+              <ul class="features" role="list">
+                <li><b>Dashboard</b>Revenue, cash collected, today's bookings, occupancy and what needs attention.</li>
+                <li><b>Calendar &amp; bookings</b>Every room by day, week or month, with pending requests to review.</li>
+                <li><b>Active sessions</b>Everyone in the space right now, with live timers, running bills and one-tap check-out.</li>
+                <li><b>Customers &amp; hour packages</b>Customer profiles with activity history, prepaid hour packages, coupons and reviews.</li>
+                <li><b>Wi-Fi sessions &amp; speed profiles</b>A MikroTik router connected through its API, so speed is set per customer without command-line work.</li>
+                <li><b>Money</b>Products, financials and expenses, with each workspace's data kept separate.</li>
+              </ul>
+            </div>
+          </section>
 
-      <!-- 10. Outcome -->
-      <section class="cs-section" aria-labelledby="outcome">
-        <div class="container cs-grid">
-          <h2 id="outcome"><span class="num">07</span>Where it stands</h2>
-          <div class="prose reveal">
-            <ul>
-              <li>Both products are live: the marketplace at <strong>link-space.net</strong> and the owner panel at <strong>panel.link-space.net</strong>.</li>
-              <li>The marketplace lists coworking spaces in Cairo and Giza, starting with Dokki and New Heliopolis.</li>
-              <li>Owners can start on a free plan, with a 14-day trial of paid plans and no credit card needed.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- 11. Screenshots -->
-      <section class="cs-section" aria-labelledby="walkthrough">
-        <div class="container">
-          <div class="cs-grid" style="margin-bottom: var(--s-7)">
-            <h2 id="walkthrough"><span class="num">08</span>Visual walkthrough</h2>
-            <p class="prose" style="color: var(--text-2); font-size: var(--fs-lg)">Screenshots of the live products, captured on 9 December 2026.</p>
-          </div>
-          <div class="gallery">
-            <figure class="figure reveal">
-              <img class="shot" src="../assets/img/projects/link-space/customer-workspaces.jpg" width="1440" height="636" loading="lazy" alt="Workspace listing titled “Coworking spaces in Cairo and Giza” with filters for All cities, Dokki and New Heliopolis, and cards for Axis Workspace and Link Space.">
-              <figcaption><b>Discover.</b> Coworking spaces filtered by area, each opening onto its rooms and prices.</figcaption>
-            </figure>
-            <div class="figure-row">
-              <figure class="figure reveal">
-                <img class="shot" src="../assets/img/projects/link-space/customer-about.jpg" width="1440" height="664" loading="lazy" alt="About page: “A simpler way to find a place to work”, next to a phone showing a training room booking with date, time slots and a total of EGP 200.">
-                <figcaption><b>Book.</b> The booking sheet: pick a date and a free start time and see the total before continuing.</figcaption>
-              </figure>
-              <div class="phones reveal">
-                <figure class="figure">
-                  <img class="shot" src="../assets/img/projects/link-space/customer-home-mobile.jpg" width="390" height="844" loading="lazy" alt="Link Space home page on a phone.">
-                  <figcaption><b>Mobile.</b> Home</figcaption>
-                </figure>
-                <figure class="figure">
-                  <img class="shot" src="../assets/img/projects/link-space/customer-workspaces-mobile.jpg" width="390" height="844" loading="lazy" alt="Workspace listing on a phone.">
-                  <figcaption><b>Mobile.</b> Workspaces</figcaption>
+          <section class="cs-block" aria-labelledby="walkthrough">
+            <header><p class="kicker"><span class="num">07</span>Walkthrough</p><h2 id="walkthrough">From finding a room to <em>closing the day</em></h2></header>
+            <div class="steps">
+              <div class="step reveal">
+                <div class="step-text">
+                  <p class="meta">Step 1 · For people</p>
+                  <h3>Discover a space</h3>
+                  <p>Spaces are listed by area, each opening onto its rooms, photos and prices.</p>
+                </div>
+                <figure class="shot">
+                  <div class="frame"><img src="../assets/img/projects/link-space/customer-workspaces.jpg" width="1440" height="636" loading="lazy" alt="Workspace listing titled “Coworking spaces in Cairo and Giza” with filters for All cities, Dokki and New Heliopolis."></div>
+                  <figcaption><b>link-space.net/workspaces</b> · live site</figcaption>
                 </figure>
               </div>
-            </div>
-            <figure class="figure reveal">
-              <img class="shot" src="../assets/img/projects/link-space/owner-dashboard-demo.jpg" width="1150" height="603" loading="lazy" alt="Owner dashboard with a sidebar for sessions, bookings, rooms, customers, hour packages, products, financials, expenses, staff and settings, and panels for revenue, today's schedule, occupancy and available rooms.">
-              <figcaption><b>Run.</b> The owner dashboard, from the interactive demo on panel.link-space.net. The figures shown are the demo's sample data, not real business results.</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
 
-      <!-- 12. Links -->
-      <section class="cs-section" aria-labelledby="links">
-        <div class="container cs-grid">
-          <h2 id="links"><span class="num">09</span>Project links</h2>
-          <ul class="link-cards reveal" role="list">
-            <li>
-              <a href="https://link-space.net" target="_blank" rel="noopener">
-                <span class="url">link-space.net
-                  <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
-                </span>
-                <span class="desc">Find and book a coworking room<span class="sr-only"> (opens in a new tab)</span></span>
-              </a>
-            </li>
-            <li>
-              <a href="https://panel.link-space.net" target="_blank" rel="noopener">
-                <span class="url">panel.link-space.net
-                  <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
-                </span>
-                <span class="desc">Owner panel and interactive demo<span class="sr-only"> (opens in a new tab)</span></span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+              <div class="step reveal">
+                <div class="step-text">
+                  <p class="meta">Step 2 · For people</p>
+                  <h3>Book by the hour</h3>
+                  <p>Pick a date and a free start time; the total is shown before you continue.</p>
+                </div>
+                <figure class="shot">
+                  <div class="frame"><img src="../assets/img/projects/link-space/customer-about.jpg" width="1440" height="664" loading="lazy" alt="About page next to a phone showing a training room booking with date, time slots and a total of EGP 200."></div>
+                  <figcaption><b>The booking sheet</b> · live site</figcaption>
+                </figure>
+              </div>
 
-      <!-- 13. Navigation -->
-      <section class="cs-section" aria-label="More work">
-        <div class="container">
-          <div class="cs-next">
-            <div>
-              <h2>More case studies are in preparation</h2>
-              <p>In the meantime, see my experience or get in touch.</p>
+              <div class="step reveal">
+                <div class="step-text">
+                  <p class="meta">Step 3 · For owners</p>
+                  <h3>Plan the day</h3>
+                  <p>The calendar shows every room against the space's working hours, with today's bookings, live sessions and requests waiting for review above it.</p>
+                </div>
+                <figure class="shot">
+                  <div class="frame"><img src="../assets/img/projects/link-space/owner-calendar.jpg" width="1600" height="1000" loading="lazy" alt="Owner calendar in day view: rooms such as Board Room, Meeting Room A and Podcast Studio on rows, hours on columns, with confirmed bookings."></div>
+                  <figcaption><b>Calendar</b> · demo workspace, sample data</figcaption>
+                </figure>
+              </div>
+
+              <div class="step reveal">
+                <div class="step-text">
+                  <p class="meta">Step 4 · For owners</p>
+                  <h3>Run the floor</h3>
+                  <p>Walk-in customers in the shared hall get a live session. The timer and bill update as they work, products like coffee are added in one tap, and check-out shows the total.</p>
+                </div>
+                <figure class="shot">
+                  <div class="frame"><img src="../assets/img/projects/link-space/owner-sessions.jpg" width="1600" height="1000" loading="lazy" alt="Active sessions: five demo customers in the Shared Hall, each with elapsed time, a running bill in EGP and a Check out button."></div>
+                  <figcaption><b>Active sessions</b> · demo workspace, fictional customers</figcaption>
+                </figure>
+              </div>
+
+              <div class="step reveal">
+                <div class="step-text">
+                  <p class="meta">Step 5 · For owners</p>
+                  <h3>Control the internet</h3>
+                  <p>Each customer has an internet plan. Changing it in the panel updates the customer on the space's MikroTik router, which is connected once in settings.</p>
+                </div>
+                <div class="shot-stack">
+                  <figure class="shot">
+                    <div class="frame"><img src="../assets/img/projects/link-space/owner-customer-wifi.jpg" width="1600" height="1000" loading="lazy" alt="Customer profile with contact details, an internet plan card for Premium 25 Mbps with download and upload speeds, and recent activity."></div>
+                    <figcaption><b>Customer profile and internet plan</b> · fictional demo member</figcaption>
+                  </figure>
+                  <figure class="shot">
+                    <div class="frame"><img src="../assets/img/projects/link-space/owner-router.jpg" width="1600" height="1000" loading="lazy" alt="Settings page with a MikroTik connection form for host, port, username and password, and a working hours section."></div>
+                    <figcaption><b>Router connection</b> · settings</figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="step reveal">
+                <div class="step-text">
+                  <p class="meta">Step 6 · For owners</p>
+                  <h3>See the business</h3>
+                  <p>The dashboard pairs revenue with cash actually collected after refunds, shows occupancy and what needs attention, and explains the numbers in plain sentences. A setup guide tracks what a new space still has to configure.</p>
+                </div>
+                <figure class="shot">
+                  <div class="frame"><img src="../assets/img/projects/link-space/owner-dashboard.jpg" width="1600" height="1000" loading="lazy" alt="Owner dashboard: revenue trend chart with a Show table option, revenue and cash collected today, bookings, occupancy, available rooms and a What you should know box."></div>
+                  <figcaption><b>Dashboard</b> · demo workspace; figures are sample data, not business results</figcaption>
+                </figure>
+              </div>
+
+              <div class="step reveal">
+                <div class="step-text">
+                  <p class="meta">Everywhere</p>
+                  <h3>Arabic, English and the phone</h3>
+                  <p>The panel switches between English and Arabic with a full right-to-left layout, and both sides work on a phone.</p>
+                </div>
+                <div class="shot-stack">
+                  <figure class="shot">
+                    <div class="frame"><img src="../assets/img/projects/link-space/owner-dashboard-ar.jpg" width="1600" height="1000" loading="lazy" alt="The owner dashboard in Arabic with a right-to-left layout."></div>
+                    <figcaption><b>Dashboard in Arabic</b> · demo workspace</figcaption>
+                  </figure>
+                  <div class="phones">
+                    <figure class="shot">
+                      <div class="frame"><img src="../assets/img/projects/link-space/customer-home-mobile.jpg" width="390" height="844" loading="lazy" alt="Link Space home page on a phone."></div>
+                      <figcaption>Marketplace</figcaption>
+                    </figure>
+                    <figure class="shot">
+                      <div class="frame"><img src="../assets/img/projects/link-space/customer-workspaces-mobile.jpg" width="390" height="844" loading="lazy" alt="Workspace listing on a phone."></div>
+                      <figcaption>Workspaces</figcaption>
+                    </figure>
+                    <figure class="shot">
+                      <div class="frame"><img src="../assets/img/projects/link-space/owner-mobile.jpg" width="780" height="1688" loading="lazy" alt="Owner dashboard on a phone with the revenue trend chart."></div>
+                      <figcaption>Owner panel</figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="hero-actions">
-              <a class="btn btn-ghost" href="../index.html#experience">Experience</a>
-              <a class="btn btn-primary" href="../index.html#contact">Let's connect</a>
-            </div>
-          </div>
+          </section>
+
+          <section class="cs-block" aria-labelledby="decisions">
+            <header><p class="kicker"><span class="num">08</span>Decisions</p><h2 id="decisions">Choices that shaped the product</h2></header>
+            <ul class="decisions reveal" role="list">
+              <li class="decision">
+                <h3><span>01</span>Book rooms online; keep shared seats at the venue</h3>
+                <p>Online booking covers meeting rooms, training rooms, studios and private offices. Shared seats are handled at the space as live sessions, so the marketplace focuses on rooms people plan ahead for.</p>
+              </li>
+              <li class="decision">
+                <h3><span>02</span>Show the money before the commitment</h3>
+                <p>The total before booking, the cancellation policy up front, and the refund before a cancellation is confirmed.</p>
+              </li>
+              <li class="decision">
+                <h3><span>03</span>Treat the internet as part of the product</h3>
+                <p>A coworking space sells access as much as chairs. Connecting the panel to the MikroTik router puts Wi-Fi, sessions and billing in one place.</p>
+              </li>
+              <li class="decision">
+                <h3><span>04</span>Price by the size of the space</h3>
+                <p>Plans scale with active customers and start free, so a small space can begin without a large upfront cost.</p>
+              </li>
+              <li class="decision">
+                <h3><span>05</span>Every chart can be read as a table</h3>
+                <p>Charts in the panel have a “Show table” option, and key numbers come with a sentence that explains them, so the numbers can be read without interpreting a chart.</p>
+              </li>
+              <li class="decision">
+                <h3><span>06</span>Arabic is not an afterthought</h3>
+                <p>The panel works fully in Arabic, right to left, alongside English, so owners and staff can work in the language they prefer.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="cs-block" aria-labelledby="status">
+            <header><p class="kicker"><span class="num">09</span>Where it stands</p><h2 id="status">Live, and early</h2></header>
+            <ul class="status-list reveal" role="list">
+              <li><span>Both products are live: the marketplace at <strong>link-space.net</strong> and the owner panel at <strong>panel.link-space.net</strong>.</span></li>
+              <li><span>The marketplace lists coworking spaces in Cairo and Giza, starting with Dokki and New Heliopolis.</span></li>
+              <li><span>Owners can start on a free plan, with a 14-day trial of paid plans and no credit card needed.</span></li>
+              <li class="is-pending"><span>Usage and growth figures are not published yet.</span></li>
+            </ul>
+          </section>
+
+          <section class="cs-block" aria-labelledby="links">
+            <header><p class="kicker"><span class="num">10</span>Links</p><h2 id="links">Try it yourself</h2></header>
+            <ul class="link-cards reveal" role="list">
+              <li>
+                <a href="https://link-space.net" target="_blank" rel="noopener">
+                  <span class="url">link-space.net <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+                  <span class="desc">Find and book a coworking room<span class="sr-only"> (opens in a new tab)</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://panel.link-space.net" target="_blank" rel="noopener">
+                  <span class="url">panel.link-space.net <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+                  <span class="desc">Owner panel and interactive demo<span class="sr-only"> (opens in a new tab)</span></span>
+                </a>
+              </li>
+            </ul>
+          </section>
         </div>
-      </section>
+      </div>
     </article>
+
+    <!-- Related -->
+    <section class="related" aria-labelledby="related-title">
+      <div class="container">
+        <div class="related-head">
+          <div><p class="kicker">Keep exploring</p><h2 id="related-title">Related projects</h2></div>
+          <a class="text-link" href="../index.html#work">All work
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="projects">
+          <article class="pc" style="--project: #7c95f2">
+            <a class="pc-inner" href="team-hub.html">
+              <div class="frame"><img src="../assets/img/projects/team-hub/tasks.jpg" width="1440" height="900" loading="lazy" alt="Team Hub task list in dark mode."></div>
+              <div class="pc-body">
+                <p class="pc-type meta">Internal tool · Link Space</p>
+                <h3>Team Hub</h3>
+                <p>The workspace Link Space's team uses to bring coworking spaces onto the platform.</p>
+                <div class="pc-foot"><span class="pc-role">Role: <b>Founder</b></span><span class="pc-cta">Case study <svg class="arrow-r" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+              </div>
+            </a>
+          </article>
+          <article class="pc" style="--project: #f49a24">
+            <a class="pc-inner" href="edushift-ai.html">
+              <div class="frame"><img src="../assets/img/projects/edushift-ai/simulations.jpg" width="1600" height="836" loading="lazy" alt="EduShift AI simulation library."></div>
+              <div class="pc-body">
+                <p class="pc-type meta">EdTech · Simulations</p>
+                <h3>EduShift AI</h3>
+                <p>A learning platform where people practise business, leadership and project decisions in simulations.</p>
+                <div class="pc-foot"><span class="pc-role">Role: <b>Product Manager</b></span><span class="pc-cta">Case study <svg class="arrow-r" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -321,6 +428,7 @@
       <span>© 2026 Bahgat Ayman · Cairo, Egypt</span>
       <ul class="footer-links" role="list">
         <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
         <li><a href="https://linkedin.com/in/bahgatayman" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
       </ul>
     </div>

@@ -1,45 +1,27 @@
-# Asset requirements
+# Asset requirements (updated 10 Dec 2026)
 
-## Asset map
-| Asset | Path | Source | Used on |
-| --- | --- | --- | --- |
-| Profile photo | `profile.jpg` (700×700, 38 KB) | Resized from `Untitled design (13).png` | Home hero, OG image |
-| CV | `Bahgat_CV.pdf` | Existing | Contact |
-| Favicon | `assets/img/favicon.svg` | New, simple "B" mark | All pages |
-| LS customer home | `assets/img/projects/link-space/customer-home.jpg` | Live site, 9 Dec 2026 | Case-study cover, OG image |
-| LS workspace list | `…/customer-workspaces.jpg` | Live site | Home feature, case study |
-| LS about / booking sheet | `…/customer-about.jpg` | Live site | Case study |
-| LS mobile home / list | `…/customer-home-mobile.jpg`, `…/customer-workspaces-mobile.jpg` | Live site at 390px | Case study |
-| LS owner dashboard | `…/owner-dashboard-demo.jpg` | Interactive demo on panel.link-space.net (**sample data**) | Home feature, case study |
+## In use
+| Asset | Where |
+|---|---|
+| `profile.jpg` (700×700, from the original PNG) | Hero portrait, OG image |
+| `Bahgat_CV.pdf` | Contact → Download CV |
+| `link-space/customer-*.jpg` (6) | Homepage feature, case study steps 1–2, mobile |
+| `link-space/owner-dashboard.jpg`, `owner-calendar`, `owner-sessions`, `owner-customer-wifi`, `owner-router`, `owner-dashboard-ar`, `owner-mobile` | Homepage feature, case study steps 3–7 |
+| `link-space/logo-icon.jpg` | Link Space title mark |
+| `team-hub/tasks.jpg`, `my-day.jpg`, `founder-analytics-top.jpg` (crop of `founder-analytics.jpg`) | Team Hub card and case study |
+| `edushift-ai/simulations.jpg` | EduShift card and case study |
+| `darpe-tender/logo-mark.jpg`, `ehgezly/logo-mark.jpg`, `edushift-ai/logo-mark.jpg` (crops of the logos) | Logo tiles |
 
-Screenshots were taken with headless Chrome from public pages only. No logged-in areas were accessed.
+Not used, kept: `link-space/owner-dashboard-demo.jpg` (replaced by the sharper `owner-dashboard.jpg`), the full-size logos, `founder-analytics.jpg`, `bahgat.jpg`, `Untitled design (13).png`.
 
-## Still needed — Link Space
-Priority order:
-1. **Logged-in owner panel screenshots** with real (or anonymised) data: bookings calendar, rooms editor, live sessions, MikroTik/internet settings, hour packages, coupons/reviews.
-2. **Admin dashboard** screenshot (mentioned in brief, not public).
-3. **Booking flow on mobile**: room page → time picker → review → confirmation.
-4. **Logo** as SVG (currently not reused; screenshots carry the brand).
-5. **Real outcomes** you're happy to publish: spaces onboarded, bookings, active customers, launch date.
-6. **Your story**: why you started it, what you did yourself, team size, one hard decision and what you learned.
+Privacy note: `team-hub/tasks.jpg` shows a truncated `bahgatayman10@g…` in the sidebar. That address is already public on the site; replace the screenshot if you prefer it hidden.
 
-## Needed before other case studies can be published
-For each of **Ehgazly App, Darpe Tender, EduShift AI, Team Hub** (and optionally the **NTI graduation project**):
-
-| Item | Why |
-| --- | --- |
-| One-paragraph description: what it is, who it's for | Overview |
-| Your role, dates, team size | Role & contribution |
-| The problem / opportunity | Problem |
-| 3–6 key features | Solution |
-| 3–6 real screenshots (desktop and/or mobile) | Walkthrough |
-| Status: live / pilot / concept / client work | Outcome — and whether to publish at all |
-| Public URL(s), if any | Links |
-| Any verified result | Outcome |
-| Whether it's under NDA / can be shown | Legal |
-
-Placeholders: none were created. If a case study must ship before screenshots exist, use a plain bordered box labelled "Screenshot coming soon" (`.source-note` style), never a mock-up styled as real UI.
-
-## Optional improvements
-- A professionally lit portrait in a 4:5 crop (the hero frame is 4:5 on desktop).
-- A 1200×630 social sharing image (currently the portrait / LS screenshot).
+## Still needed
+| Project | To build or complete its case study |
+|---|---|
+| **Darpe Tender** | 3–6 screenshots of the product; a short description in your words; your timeline; what you owned as PM; any shareable outcome |
+| **Ehgezly** | Prototype screens (Figma or app); the problem you saw; timeline; why it stopped or where it stands |
+| **EduShift AI** | A simulation in progress, the progress/measurement view, a course page; your timeline; 2–3 product decisions you made; public link if any |
+| **Team Hub** | Optional: leads list/board and commission screens |
+| **Link Space** | Usage figures you're happy to publish (spaces onboarded, bookings); a real (non-demo) owner quote |
+| **Site** | A 1200×630 social card image; an updated portrait if you want one |

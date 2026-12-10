@@ -1,57 +1,23 @@
-# QA checklist
+# QA checklist — v2 refinement (10 Dec 2026)
 
-Run on 9 Dec 2026 with headless Chrome (DevTools Protocol, device emulation) against the local files. ✅ pass · ⚠️ partial / not verifiable here · ❌ fail
+Tested with headless Chrome over the DevTools protocol, from local files.
 
-## Layout & responsiveness
-| Check | Home | Case study |
-| --- | --- | --- |
-| 1440px desktop, full page reviewed | ✅ | ✅ |
-| 768px tablet | ✅ | — |
-| 390px phone (mobile emulation) | ✅ | ✅ |
-| 320px: no horizontal overflow (`scrollWidth == innerWidth`) | ✅ | ✅ |
-| Mobile menu opens (`aria-expanded=true`, menu visible), closes on link / Esc | ✅ | ✅ (same script) |
-| Fonts load (Inter, Manrope) | ✅ | ✅ |
-
-## Links & assets
 | Check | Result |
-| --- | --- |
-| All internal `href`/`src` files exist | ✅ 0 missing |
-| All in-page anchors exist; `aria-controls`/`aria-labelledby` targets exist | ✅ |
-| External links respond: link-space.net, panel.link-space.net, LinkedIn, Google Fonts | ✅ 200 |
-| Console errors / failed requests / 4xx on load | ✅ none |
-| Images have `alt`, `width`, `height`; below-the-fold images `loading="lazy"` | ✅ |
-| Largest image ≤130 KB; hero photo 38 KB (was 4.5 MB) | ✅ |
+|---|---|
+| Pages render: home, Link Space, Team Hub, EduShift AI | Pass |
+| Console errors, failed requests, 4xx | None on any page |
+| Horizontal overflow at 360 / 768 / 1024 / 1440 px | None on any page |
+| Internal links, anchors and image paths (static scan) | All resolve (0 problems) |
+| Every `<img>` has `alt`, `width` and `height` | Pass (32 images) |
+| One H1 per page, no skipped heading levels, no duplicate ids | Pass |
+| Mobile menu: opens, `aria-expanded`, closes on link / Esc / resize | Pass |
+| Scroll-spy (header nav, case-study contents) | Pass |
+| Fonts load: Geist 400/500/600, Geist Mono, Instrument Serif | Pass |
+| Text contrast: `--text-2` ≥ 6.4:1 on all dark surfaces; `--ink-2` 7.3:1 on paper; project label colours ≥ 4.5:1 on `--bg` | Pass |
+| `prefers-reduced-motion` disables transitions, reveal, ping and view transitions | Pass (by code) |
+| Demo/test data labelled in captions | Pass |
 
-## Accessibility
-| Check | Result |
-| --- | --- |
-| One `h1` per page, no skipped heading levels | ✅ |
-| Landmarks: header/nav, main, footer; skip link | ✅ |
-| Text contrast ≥ 4.5:1 for all text tokens | ✅ (lowest 5.9:1) |
-| Visible focus ring (`:focus-visible`, accent outline) | ✅ in CSS · ⚠️ not tested with a real keyboard |
-| Icons decorative (`aria-hidden`), new-tab links announced | ✅ |
-| `prefers-reduced-motion` disables motion; content visible without JS | ✅ in CSS |
-| Screen reader pass (NVDA/VoiceOver) | ⚠️ not run |
-
-## SEO & sharing
-| Check | Result |
-| --- | --- |
-| Unique `<title>` and meta description per page | ✅ |
-| Canonical URLs, Open Graph, Twitter card | ✅ (absolute URLs to `bahgatayma.me`) |
-| JSON-LD `Person` on homepage | ✅ |
-| `sitemap.xml` | ✅ |
-| OG preview on LinkedIn/WhatsApp | ⚠️ only testable after deploy |
-
-## Content integrity
-| Check | Result |
-| --- | --- |
-| Every role/date matches the CV | ✅ |
-| No invented metrics, testimonials or outcomes | ✅ |
-| Demo numbers in the panel screenshot labelled as sample data | ✅ |
-| Only verified external links | ✅ |
-
-## Before merging (manual)
-- [ ] Open both pages on a real phone.
-- [ ] Tab through the homepage with a keyboard.
-- [ ] Review the copy, especially the "Needs confirmation" list in `CONTENT_SPECIFICATION.md`.
-- [ ] After deploy: check the live URL, the CV download and the LinkedIn preview.
+## Not tested
+- Real phones and Safari; screen readers; keyboard-only walk-through end to end.
+- Social previews (need the site to be deployed).
+- 320px: the headless window would not go below 360px; layouts use single-column grids and wrap long strings, but confirm on a device.

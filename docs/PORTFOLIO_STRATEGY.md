@@ -42,3 +42,10 @@ Chosen over the suggested "I build businesses and digital products by connecting
 | Dropped XAMPP from skills | Local dev tool; reads as a student-developer CV signal and doesn't support the founder positioning. Still on the CV. |
 | Phone number not shown on the site | It is on the CV PDF, but publishing it in page text invites scraping. Email + LinkedIn are enough for first contact. |
 | "More case studies are in preparation" line | Honest signal that more work exists without inventing it. Remove once a second case study ships. |
+
+## V2 refinement (10 Dec 2026)
+- **10-second read:** the hero now ends with a product index (five products, each with role), so a visitor sees the range of work before scrolling.
+- **Projects are the centre:** Link Space gets a full-width "two sides" feature; the other four follow as cards that always state type, one-line purpose and role.
+- **Progressive disclosure:** cards → case studies → live links.
+- **Honesty over completeness:** Darpe Tender and Ehgezly stay as cards until there is material for a case study; demo and test data are labelled.
+- **Capabilities prove themselves:** each value area links to the projects where it shows.

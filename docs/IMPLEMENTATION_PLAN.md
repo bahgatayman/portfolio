@@ -45,3 +45,16 @@ Header/footer markup is duplicated in the two pages (no build step). If the site
 - Provide content for the other projects (`ASSET_REQUIREMENTS.md`).
 - Review the "Needs confirmation" list in `CONTENT_SPECIFICATION.md`.
 - Merge `feature/portfolio-v2` → `main` and push (deploys via GitHub Pages).
+
+## V2 refinement — 10 Dec 2026
+Brief: "Premium Design Refinement & Complete Project Showcase".
+
+1. **Audit** — reviewed the v2 site, the new assets you added (Team Hub, EduShift AI, Darpe Tender, Ehgezly, eight Link Space owner screenshots), and public sources (darpe.me). Asked four questions to confirm roles.
+2. **Design direction** — dark editorial; Geist + Instrument Serif + Geist Mono; lime rationed; one paper section; per-project colour. See DESIGN_SYSTEM.md.
+3. **Homepage** — new hero with product index, Link Space "two sides" feature, project cards, paper About, capability ledger with proof links, experience ledger, background panels, large contact.
+4. **Project showcase** — Link Space case study rebuilt as a 7-step story across both sides; new Team Hub and EduShift AI case studies; Darpe Tender and Ehgezly cards.
+5. **Responsive & interaction** — grids collapse ≤760px; sticky contents rail ≥1025px; staggered reveals; card hover; view transitions; reduced motion.
+6. **QA** — see QA_CHECKLIST.md.
+
+### Adding a case study now
+Case study pages share the shell of `projects/link-space.html`. Copy a page, change the meta tags, `--project` colour on `<body>`, the contents rail and the blocks. Add the page to `sitemap.xml`, the homepage card, the hero product index and the footer.
