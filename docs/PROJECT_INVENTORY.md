@@ -1,4 +1,4 @@
-# Project inventory (updated 10 Dec 2026)
+# Project inventory (updated 23 Dec 2026)
 
 | Project | What it is | Role (confirmed) | Evidence available | Published as |
 |---|---|---|---|---|
@@ -6,7 +6,7 @@
 | **Team Hub** | Link Space's internal workspace: leads/CRM, tasks, meetings, commission, intern program, founder analytics | Founder, built it for the Link Space team | 3 screenshots from a test environment (sample people) | Card + case study |
 | **EduShift AI** | Simulation-based learning platform. Tagline "Simulate Decisions. Measure Progress." | Product Manager at MindShift MENA | Logo; 1 screenshot of the simulation library | Card + short case study |
 | **Darpe Tender** | Tenders & grants product of DARPE (darpe.me, "Development Aid Market of the Middle East") | Software Developer, freelance for DARPE (corrected by Bahgat 10 Dec) | Logo only; darpe.me is live | Card linking to darpe.me |
-| **Ehgezly** | Sports-field booking app concept. Tagline "Book your field." | Founder, concept / prototype stage | Logo only | Card, no link |
+| **Ehgezly** | Football-pitch booking service (owners, players, platform). Tagline "Book your field." | Founder and backend developer, prototype | Logo; public repo with docs and changelog | Row + case study |
 | NTI graduation project | Web design programme project | Team lead | Mentioned in CV only | Mentioned in capabilities/education |
 
 Spelling: the brief says "Ehgazly"; the logo and asset folder say **Ehgezly**. The site uses the logo spelling.

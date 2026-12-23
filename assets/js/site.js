@@ -3,15 +3,6 @@
   'use strict';
 
   var doc = document;
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* Header border once the page has scrolled */
-  var header = doc.querySelector('.site-header');
-  if (header) {
-    var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 8); };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-  }
 
   /* Mobile menu */
   var toggle = doc.querySelector('.menu-toggle');
@@ -40,47 +31,45 @@
     });
   }
 
-  /* Reveal on scroll. Siblings inside [data-stagger] enter one after another. */
-  doc.querySelectorAll('[data-stagger]').forEach(function (group) {
-    Array.prototype.forEach.call(group.querySelectorAll(':scope > .reveal'), function (el, i) {
-      el.style.setProperty('--i', String(Math.min(i, 5)));
-    });
-  });
-  var reveals = doc.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) || reduceMotion) {
-    reveals.forEach(function (el) { el.classList.add('is-visible'); });
-  } else {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    reveals.forEach(function (el) { io.observe(el); });
-  }
+  /* The ID card. Once the full card has scrolled away, the small one appears and
+     says which side of Bahgat this section shows. It leaves when a section has no
+     data-as (the contact section, where the back of the card is). */
+  var root = doc.documentElement;
+  var card = doc.querySelector('[data-id-card]');
+  var rooms = doc.querySelectorAll('.room');
+  var companion = doc.querySelector('.companion');
+  if (card && companion && 'IntersectionObserver' in window) {
+    var asText = companion.querySelector('[data-as-text]');
+    var spyLinks = doc.querySelectorAll('[data-spy] a[href^="#"]');
+    var room = null;
 
-  /* Scroll-spy for in-page navigation (header nav, mobile nav, case study contents) */
-  var spyLinks = doc.querySelectorAll('[data-spy] a[href*="#"]');
-  if (spyLinks.length && 'IntersectionObserver' in window) {
-    var byId = {};
-    spyLinks.forEach(function (a) {
-      var id = a.getAttribute('href').split('#')[1];
-      var target = id && doc.getElementById(id);
-      if (!target) return;
-      (byId[id] = byId[id] || { el: target, links: [] }).links.push(a);
-    });
-    var setCurrent = function (id) {
-      spyLinks.forEach(function (a) { a.removeAttribute('aria-current'); });
-      if (byId[id]) byId[id].links.forEach(function (a) { a.setAttribute('aria-current', 'true'); });
+    var update = function () {
+      var as = room && room.getAttribute('data-as');
+      var cardGone = card.getBoundingClientRect().bottom < 60;
+      if (as) {
+        asText.textContent = as;
+        companion.style.setProperty('--dot', room.getAttribute('data-dot'));
+      }
+      root.classList.toggle('card-away', cardGone && !!as);
+      root.classList.toggle('past-hero', !!room && room !== rooms[0]);
+      root.classList.toggle('at-contact', !!room && room.id === 'contact');
     };
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) setCurrent(entry.target.id);
+
+    new IntersectionObserver(update, { rootMargin: '-60px 0px 0px 0px' }).observe(card);
+
+    var roomWatch = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        room = e.target;
+        var nav = room.getAttribute('data-nav');
+        spyLinks.forEach(function (a) {
+          if (nav && a.getAttribute('href') === '#' + nav) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+        update();
       });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    Object.keys(byId).forEach(function (id) { spy.observe(byId[id].el); });
+    }, { rootMargin: '-35% 0px -64% 0px' });
+    rooms.forEach(function (r) { roomWatch.observe(r); });
   }
 
   /* Contact form: validates, sends to FormSubmit's AJAX endpoint, shows loading / success / error.

@@ -1,35 +1,25 @@
-# Content specification (updated 10 Dec 2026)
+# Content specification
 
-Rule: every claim comes from a public page, the CV, Bahgat's own answers, or what a screenshot visibly shows. Demo/test data is labelled.
+## Length
+Every sentence adds something new. If removing it loses nothing, remove it. One idea per section, one or two sentences per project, details in the case studies.
 
-## Homepage (`index.html`)
-| Section | Content | Source |
-|---|---|---|
-| Hero | "I build businesses and the *products* that run them." + one-sentence intro + 2 CTAs | Brief, CV |
-| Product index | 5 products with role, linking to case studies or cards | Bahgat's answers |
-| 01 Work | Link Space feature (two sides), then cards for Team Hub, EduShift AI, Darpe Tender, Ehgezly | Sites, screenshots, answers |
-| 02 About | Statement + 3 short paragraphs + 4 facts | CV |
-| 03 What I do | Five value areas, each with "Seen in" project links | Brief's five areas, CV |
-| 04 Experience | Six roles as a ledger, with project links | CV |
-| 05 Background | Education (GPA 3.6, Excellent) + toolkit | CV |
-| 06 Contact | Email, LinkedIn, CV | CV |
+## Voice
+First person, plain words, short sentences. What happened, what I found, what I did next. No slogans, no invented metrics, motives or stories.
+
+## Decided by Bahgat (23 Dec 2026)
+- **Opening:** "I build products around real problems." One sentence below it, nothing more.
+- **Current roles, all three:** Founder, Link Space. Product Manager, MindShift MENA. Trainer, MindShift MENA (start date not given, so shown as "Now").
+- **Teaching:** facts and dates only. No philosophical statement, and no student story until there is a real one.
+- **Ehgezly:** Link Space was founded in September 2025. Ehgezly was built 16 April to 1 June 2026. The Link Space panel code starts 13 June 2026. Do not claim that one influenced the other.
+- **Listener:** "Those conversations showed me that bookings were only one part of running a space. Owners also needed a clearer view of their money and how their business was performing."
+- **The calendar** is the starting point that grew. Never present it as wrong or failed.
+- **EduShift AI:** Product Manager at MindShift MENA.
+- **Degree:** graduated in Business Information Systems, Helwan University, June 2026.
+- **Piano, music, travel:** one sentence in passing. No lifestyle section.
+- Link Space is not the whole identity. He explores, listens, builds, teaches and experiments.
+
+## Home, in order
+Opening → a customer → a listener → a builder (Link Space, EduShift AI, Team Hub, Darpe Tender) → a teacher → someone curious (Ehgezly) → contact and the back of the card.
 
 ## Case studies
-| Page | Sections | Evidence |
-|---|---|---|
-| `projects/link-space.html` | Intro, Overview, Problem, Who it's for, Vision & strategy, My role, The product, 7-step walkthrough, 6 decisions, Where it stands, Links, Related | Live sites + owner-panel demo screenshots |
-| `projects/team-hub.html` | Intro, Overview, Why it exists, Who uses it, My role, 4 decisions, The product, Walkthrough, Where it stands, Related | Screenshots (test data), Bahgat's confirmation |
-| `projects/edushift-ai.html` | Intro, Overview, Opportunity, Who it's for, My role, The product, Related | Logo tagline, one screenshot, CV role description |
-
-Darpe Tender and Ehgezly have cards only: a logo is not enough for an honest case study.
-
-## Needs confirmation from Bahgat
-1. **Team Hub "Why it exists"** frames the team as members and interns working field visits, calls, demos and proposals. This is read from the screenshots (lead source "Field visit", "Intern Program", pipeline stages). Correct it if the team works differently.
-2. **Team Hub decisions** are described from what the product visibly does. Add your reasoning if it differs.
-3. **Link Space decisions 05–06** (charts readable as tables; full Arabic) are read from the panel screenshots.
-4. **EduShift AI "My role"** reuses your CV's MindShift MENA description. Replace with EduShift-specific work.
-5. **EduShift AI "Languages"** says "English, with a language switch". Confirm whether Arabic is supported.
-6. **Darpe Tender description**: "the tenders and grants product of DARPE". Role is freelance Software Developer (corrected). Confirm the description and the dates of the freelance work.
-7. **Ehgezly**: "an app concept for finding and booking sports fields", "Concept & prototype". Confirm.
-8. **Link Space "Who it's for"** lists freelancers, teams, trainers and creators, inferred from the room types.
-9. **Spelling**: Ehgezly (logo) vs Ehgazly (brief).
+Problem → people → product → what I learned → what is still open.
