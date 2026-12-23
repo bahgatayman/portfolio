@@ -33,3 +33,4 @@ A 250ms fade is the only movement, and it is off under `prefers-reduced-motion`.
 - Real screenshots only, with the exact role beside them.
 - The opening has three focal points: headline, ID card, one button. Everything else stays quiet.
 - WhatsApp appears after the opening, and floats only where the margin has room (1100px and up); on phones it is in the menu.
+- After changing `site.css` or `site.js`, raise the `?v=` number in every page. Cloudflare and browsers keep the old file for four hours otherwise.
